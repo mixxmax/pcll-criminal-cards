@@ -138,9 +138,9 @@ header.header starlight-theme-select label {
     width: var(--sl-sidebar-width) !important;
   }
 
-  /* Expand container out of the default 45rem bottleneck */
-  .sl-container {
-    max-width: 90rem !important;
+  /* Content column fills the pane edge-to-edge up to the TOC (no dead gap) */
+  .content-panel .sl-container {
+    max-width: none !important;
     margin-inline: 0 !important;
   }
 }
@@ -150,7 +150,7 @@ header.header starlight-theme-select label {
 }
 
 .sl-markdown-content {
-  max-width: 90rem !important;
+  max-width: none !important;
   line-height: 1.8;
   color: var(--sl-color-gray-2);
   -webkit-font-smoothing: antialiased;
