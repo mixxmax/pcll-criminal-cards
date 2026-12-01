@@ -76,6 +76,8 @@ cohort: "2026-27"
 **内容纪律**
 - **只处理可采性，不写辩护**——"It's not about the defense. It's not about truth."实体抗辩一个字都不进通知书〔SG6REC L338 "it's not about the defense. It's not about truth."〕。
 - **原话逐字引用**——"They have to be exact"，不能改写对方的话〔SG7REC L426 "can't that kind of thing. They have to be"〕。
+- **细节写到控方能回应即可，不必穷举**——写明时间、地点和涉及的人，让控方能传召这些人回应指控；不必列出每一下殴打、每一句威胁或利诱，只要控方知道涉及哪些人、他们大致做了什么〔L12T L1831 "So the time, the place, the people involved, so that the prosecution can call those people"〕〔L12T L1837 "You don't have to allege every single blow"〕〔L12T L1840 "or every single threat or inducement."〕〔L12T L1843 "As long as the prosecution is alerted to the general issue"〕。与上一条不冲突：要逐字引用的是对方说过、准备据以反对的那句话；不必穷举的是全部不当行为的细节（本层判断）。
+- **写明行为造成的后果**——说明这些行为使客户在本可保持沉默时开口、作出并非自愿的承认〔L12T L2287 "speak where he might have remained silent, make admissions that he did not make voluntarily."〕。
 - **分清压力来源**——先判断不安来自被告自己的心理（焦虑、既往创伤、环境因素）还是对方言行造成；只有对方言行造成的才是反对理由〔SG6REC L338 "is it down to an M or is it down to PW1"〕〔SG7REC L298 "it's something that he self-generated because of his condition"〕。
 - **逐句定性**——每句话分别判断是陈述事实、威胁、利诱、压迫还是以上皆非：
  - 告知后果严重性（"这罪很严重、定罪很可能坐牢"）属陈述事实，本身不算威胁；
@@ -90,9 +92,10 @@ cohort: "2026-27"
 
 **法律构件**
 - **PIA 只在身份有争议时展开**——对方是警员就不必细写；有争议时用 *Deokinanan v R* [1969] 1 AC 20 两肢：(i) 该人对被告或检控程序是否有权力或控制；(ii) 被告是否认为他是权势人士〔SG6REC L314 "If it's a police officer, then you don't really have to go into so much detail"〕〔SG7REC L290–L293 "He was barring their entry to onwards towards immigration,"〕。
-- **自愿性两段式**（*Chau Ching Kay v HKSAR* [2002] 1 HKLRD 99）：(i) 客观上权势人士有无作出足以构成利诱的行为；(ii) 控方能否在排除合理疑点程度上证明该利诱未影响被告心智〔SG6REC L338 "Whether the prosecution have proved beyond reasonable doubt that"〕。
+- **自愿性两段式**（*Chau Ching Kay v HKSAR* [2002] 1 HKLRD 99）：(i) 客观上权势人士有无作出足以构成利诱的行为；(ii) 控方能否在排除合理疑点程度上证明该利诱未影响被告心智〔SG6REC L338 "Whether the prosecution have proved beyond reasonable doubt that"〕。举证责任在控方，标准是排除合理疑点〔L12T L1905 "the burden is on the prosecution to prove that any statement was voluntary"〕。
 - **违反 R&Ds 写明条文编号**——逐项列 Rule／Direction 号；注意 Rule 7 适用于海关、ICAC、入境处等纪律人员，**很可能不适用于普通保安员**；**没有违反 R&Ds 陈述仍可被裁定非自愿**〔SG6REC L314 "you need to quote which which rules"〕〔SG6REC L342 "Doesn't have to be reliant on rules and directions and breaches."〕〔SG7REC L398 "I'm looking at Rule Seven."〕〔SG6REC L338–L338 "Whether the prosecution have proved beyond reasonable doubt that"〕〔SG7REC L270 "And what about 6d? Statement has no value in"〕〔SG7REC L398–L401 "I mean, I think so. You could argue that"〕。
 - **剩余裁量要写，并写明请法庭考虑的因素**——年龄、同行家属处境、焦虑与精神状况等个案因素；衡量证明价值与偏见效果；可参 *SJ v Lam Tat Ming*。往届范本以 "further and/or alternatively" 作备位收尾〔SG6REC L342 "what factors are you inviting the court to apply"〕〔SG7REC L398–L405 "I mean, I think so. You could argue that"〕。
+ - **分量提示（Norton 论坛答复）**：迟延警诫、未告知可咨询律师、非法搜查等不公平的调查方式，可以支持以剩余裁量排除；但这些论点通常已在自愿性部分提出，所以以剩余裁量排除的情况很少见〔MAILR L42 "in the sense of a late caution, D not being informed of his right to legal advice"〕〔MAILR L42 "so it is rare for residual discretion to be exercised in this context."〕。起草时备位段要点出自愿性论证以外的不公平因素，不要只把同一批事实再说一遍（本层归纳）。
 
 **通知书正文能否引判例（已有官方定论）**
 - 录音先后出现 "You can put cases, yes" 与疑似 ASR 误转的 "You can't put cases in"，录音本身前后矛盾，但下一条的官方口径已经明确；但同段教授说清了弹性空间：**测试可以展开写也可以简写**（"you could put the test down if you want"），且这是 "a very subjective document"——**写法风格属起草者裁量，重点是分析为何构成利诱**，不写成 "scholaristic document"〔SG6REC L350–L361 "You can put cases, yes."〕。
@@ -171,7 +174,8 @@ cohort: "2026-27"
 - [ ] PIA 只在有争议时用 *Deokinanan* 两肢展开？
 - [ ] 自愿性两段式测试的实质写全（Notice 正文不点判例名）？
 - [ ] R&D 违反按条文号列出、并说明无违反亦可非自愿？
-- [ ] 剩余裁量备位＋具体因素？
+- [ ] 剩余裁量备位＋具体因素（不只是重复自愿性的事实）？
+- [ ] 每项不当行为写明时间、地点、涉及的人和造成的后果（不必穷举每一下、每一句）？
 - [ ] 判例处理按 GD26／导师确认口径？
 
 <!-- BEGIN:cite-legend -->
@@ -196,4 +200,6 @@ cohort: "2026-27"
 > | T23 | PP 2023 - Review Transcript | 本届讲义 | 2026-27 |
 > | T24D | PP 2024 Dec. - Review Transcript | 本届讲义 | 2026-27 |
 > | L6 | LGS.SIX.Notes.2026 | 本届讲义 | 2026-27 |
+> | L12T | LGS12 逐页讲课转录（本机自动转录，2026-11-26，未人工校对） | 本届讲义 | 2026-27 |
+> | MAILR | Norton 论坛答复：Judge's residual discretion – unfairness limb（2026-11-25） | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->

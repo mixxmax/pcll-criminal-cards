@@ -12,7 +12,7 @@ description: "教授对判后内部备忘录的全部起草口径：理由评级
 判后备忘录处理的是**区院／原讼庭→上诉法庭（CA）轨道**的完整启动工程——与裁判法院三轨不同，这里一切先过"许可"闸。底盘如下：
 
 **1. 28 日死线与 Form XI**
-- 对 DC／CFI 定罪或刑期上诉，须于 **28 日**内（判刑迟于定罪逾 7 日则自判刑日起算，s.83Q(2)）以 **Form XI** 申请上诉许可＋notice of motion；仅经原审法官出证书的纯法律问题可用 Form VIII。
+- 对 DC／CFI 定罪或刑期上诉，须于 **28 日**内（判刑迟于定罪逾 7 日则自判刑日起算，s.83Q(2)）以 **Form XI** 申请上诉许可＋notice of motion；仅涉及纯法律问题的定罪上诉可用 Form VIII（当然上诉，无需许可）。
 - **讼费上诉是独立轨道**：死线与主上诉分别计算，且**不需要 leave**。
 - 配套动作：向原审法官申请 **Statement of Findings**（找法官的裁断依据）；实务细节如被告须在相关文件**亲自签署**。
 
@@ -67,14 +67,16 @@ description: "教授对判后内部备忘录的全部起草口径：理由评级
 **表格、死线与操作**
 - **Form XI＋notice of motion**——CA 轨用 Form XI 申请 leave 连 notice of motion；**notice of motion 载明 grounds，无论是否 leave 阶段都要递交**〔SG8REC L568–580〕。
 - **两条死线分开算**——定罪＋刑期上诉：**判后 28 日**（自 sentence 起算，非 conviction）；**讼费上诉：21 日、不需 leave、是独立文件**，但可与主上诉同一聆讯审理〔SG8REC L584–600〕。
+ - ⚠️ **与讲义对账**："自 sentence 起算"只在判刑迟于定罪逾 7 日时成立（s.83Q(2)）；同日或 7 日内判刑的，定罪上诉 28 日自定罪翌日起算〔L10 L601 "where sentence is passed more than 7 days after the date of conviction"〕〔L10 L621 "Do not count the day of conviction or sentence for an appeal to the CA."〕。考试中讼费上诉不必算出最后一日，只写 s.19 CCCO、Notice of Motion、21 日和法院〔MAILC L42 "for the purposes of your exam, you do not need to calculate the last day to appeal a costs order"〕。详见 EX01 §11。
 - **Form 102（MC 轨对照）**——裁判法院轨用 Form 102、判后 14 日，存档后裁判官有义务准备裁断理由；写备忘录时先确认本案法院层级选对表格〔SG8REC L384〕。
 - **Bail pending appeal**——上诉法庭轨向 JA 申请；**先存档再申请**；胜算不足时如实写"probably not"〔SG8REC L580〕。
 - **leave 机制的存在理由是过滤**——"filter it out"无胜望的上诉；写 leave 申请时理由强度就是一切〔SG8REC L30〕。
 - **讼费**：被裁定承担检方讼费的上诉路径与依据分别处理（*Chan Kwok Wah*、*Wai Sau Cheong* 类判例核查）〔SG8REC L584–600〕。
 
 **写作纪律**
-- **备忘录是建议不是摘要**——每个争点给结论性判断与建议动作；不确定的写"待查／不确定"，不模糊带过。（起草纪律，非录音原话）
-- **与客户信分工**——信给非专业读者讲"值不值、怎么走"；备忘录给专业读者讲"每个争点怎么打、文件怎么办、死线在哪"，不要混写。（起草纪律，非录音原话）
+- **备忘录是建议不是摘要**——开头就写明你的意见，不让读者猜；每个争点给结论性判断与强弱评级，以便分出较好和较弱的理由；不确定的写"待查／不确定"，不模糊带过〔L12T L106 "So don't leave the reader guessing from the outset, always say what your opinion is going"〕〔L12T L233 "Try to say whether it's a good or a strong or a reasonable or a weaker ground of appeal"〕。"待查／不确定"一句为本层起草纪律。
+- **判例要套到本案事实上**——只说"有判例要求 voir dire"不够，要接着说明本案哪些事实触发了该规则〔L12T L164 "So, it's not enough to just say there is case law that requires of why dear, you have"〕〔L12T L167 "to then apply that case to your facts."〕；能用判例或条文支持的意见都要支持〔L12T L81 "But you will always need to back up your advice if you can in order to make your case stronger"〕。
+- **与客户信分工**——合伙人懂法律术语，但没有你那样熟悉案情，也没有时间想过法律怎样适用，所以备忘录要把推理讲清楚；客户信给非专业读者讲"值不值、怎么走"，两者不要混写〔L12T L42 "So it's different to writing a letter to a client because in a memo to a supervising"〕〔L12T L54 "and remember the partner will not have had the same exposure to the facts of the case"〕。
 
 ## 参考范例与 precedent
 
@@ -85,7 +87,8 @@ description: "教授对判后内部备忘录的全部起草口径：理由评级
 
 ## 起草自检清单
 
-- [ ] 每条 ground 有强弱评级＋评级理由？
+- [ ] 开头已写明结论意见？
+- [ ] 每条 ground 有强弱评级＋评级理由，判例已套到本案事实？
 - [ ] "bias"类表述已客观化？
 - [ ] 每条轨道的表格／死线／leave 要求分开写清？
 - [ ] 讼费上诉（免 leave、独立死线）单独处理？
@@ -100,4 +103,7 @@ description: "教授对判后内部备忘录的全部起草口径：理由评级
 > | 码 | 文件 | 层级 | 学年 |
 > |---|---|---|---|
 > | SG8REC | SG08 Otter Transcript（2026-11-18） | 本届课堂 | 2026-27 |
+> | L12T | LGS12 逐页讲课转录（本机自动转录，2026-11-26，未人工校对） | 本届讲义 | 2026-27 |
+> | L10 | LGS.TEN.Notes.2026（上诉） | 本届讲义 | 2026-27 |
+> | MAILC | Norton 论坛答复：Calculation of days for appeal（2026-11-25） | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->

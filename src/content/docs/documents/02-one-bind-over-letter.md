@@ -72,6 +72,16 @@ description: "教授对 bind over 申请信的全部起草口径：WP 性质、�
 - **援专业条例要点名全称**——年轻检控官未必知道缩写；写"可面临纪律处分＋定罪＝双重惩罚"更有说服力〔SG8REC L329〕。
 - **禁写"保护公众"**——说 bind over 能保护公众＝把当事人写成危险人物／惯犯，自毁立场；用词要谨慎〔SG8REC L329〕。
 
+**LGS4 讲座补充（前刑事检控专员 Grenville Cross SC）**——十条完整口径见 06 卡 0G.1，这里只列起草时最常用的六条：
+- **不以讼费相威胁**——"否则我们会追讨讼费"总是不明智〔L4T L175 "Now this is invariably an unwise thing to do."〕。
+- **写控方起诉时不知道的新情况**——控方已知的事实（如年龄）重提作用不大〔L4T L232 "So that's the point to be emphasized, that since the decision to prosecute was made,"〕。
+- **用文件撑起主张**——以病情为理由就附医生报告，信要能独立读懂〔L4T L271 "offense in the first place, then obtain a medical report from a practitioner to that effect"〕〔L4T L295 "by making it as self-contained as you can."〕。
+- **写出警方或裁判官的态度**——警方已表示不反对、裁判官已在庭上表示案件适合签保，都应写进信里〔L4T L481 "the police have already indicated that they have no objection to what you are now proposing."〕〔L4T L493 "of the case, the magistrate may actually comment that the case is suitable for a binding, or"〕。
+- **正视加重因素并加以平衡**，不要只写有利因素〔L4T L721 "acknowledge the point, the factors which are against your client,"〕。
+- **结尾表示愿意面谈**，显示申请是认真的〔L4T L733 "to discuss the issues and to elaborate on the points made in a face-to-face meeting at the"〕。
+
+> 讲座转录为本机自动生成、未人工校对；只作写法口径，规则以检控守则和讲义为准。
+
 ## 参考范例与 precedent
 
 - 本届范例：[📄 O.N.E. Bind Over Letter docx](/pcll-criminal-cards/files/documents/sg02-one-bind-over-letter.docx)（＋md 正文）
@@ -89,6 +99,8 @@ description: "教授对 bind over 申请信的全部起草口径：WP 性质、�
 - [ ] 专业后果引了条例全称＋双重惩罚论述？
 - [ ] 判例真正对题？
 - [ ] 案情弱化止于事实、未虚构？
+- [ ] 写了控方起诉时不知道的新情况，并有文件支持？
+- [ ] 加重因素已正面回应？没有讼费威胁、没有批评检控决定？
 
 <!-- BEGIN:cite-legend -->
 > [!info]- 引注图例
@@ -96,5 +108,6 @@ description: "教授对 bind over 申请信的全部起草口径：WP 性质、�
 > | 码 | 文件 | 层级 | 学年 |
 > |---|---|---|---|
 > | SG2CAP | SG02 课堂录音转录与纪要（2026-10-10） | 本届课堂 | 2026-27 |
+> | L4T | LGS4 Grenville Cross SC 讲座：Negotiation of Pleas with the DoJ（本机自动转录，2026-11-26） | 本届讲义 | 2026-27 |
 > | SG8REC | SG08 Otter Transcript（2026-11-18） | 本届课堂 | 2026-27 |
 <!-- END:cite-legend -->

@@ -155,6 +155,7 @@ flowchart TD
 > | 码 | 文件 | 层级 | 学年 |
 > |---|---|---|---|
 > | L4N | 本届 LGS 4 谈判与审讯概览讲义 | 本届讲义 | 2026-27 |
+> | L4T | LGS4 Grenville Cross SC 讲座：Negotiation of Pleas with the DoJ（本机自动转录，2026-11-26，未人工校对） | 本届讲义 | 2026-27 |
 > | L5N | 本届 LGS 5 Notes（审前问题与 O.N.E. Bind Over 主讲义） | 本届讲义 | 2026-27 |
 > | L5S | 本届 LGS 5 课堂幻灯 Parts 1&2 REVISED | 本届讲义 | 2026-27 |
 > | CAP-K5 | PCLL8050 LGS5 PT 课堂字幕 | 本届讲义 | 2026-27 |
@@ -216,6 +217,8 @@ flowchart TD
 | 量刑事实 | 澄清或修订 summary of facts | 客户承认与争执的具体事实及其后果 |
 
 三类对象可能在实际案件的不同阶段出现，但当前 SG 若只要求 ONE，不能擅自把信写成轻罪认罪要约——两条轨道各有自己的审查逻辑与文书（与 0G 红线六并读）〔SGS2 L150 "NOTE: YOU ARE ONLY EXPLORING THE POSSIBILITY OF AN O.N.E. BIND OVER"〕。谈判范围的边界：可以尝试协商未控且非现有法定替代罪的罪名，是否接受与如何修改起诉书由控方决定；要区分「谈判可以谈什么」与「现有起诉书能作什么裁决」〔L4N L36 "The ways in which you can negotiate with the Prosecution, including asking them not"；L5N L104–L136 "Once the Defendant has been charged, at some point before"；L5N L144–L152 "Amending the charge – Defence Counsel will usually write to"；L5N L282–L284 "A Defendant may sometimes wish to offer a guilty plea to an"；L5N L284 "The only possibility would be for the Judge to amend the charge of his own initiative."；L5N L144 "Amending the charge – Defence Counsel will usually write to the Prosecution"〕。
+
+==**【LGS04 讲座补充｜与律政司协商的四种情形】** 前刑事检控专员 Grenville Cross SC 的讲座按"要律政司做什么"分四种：① **请求不起诉**——客户仍在调查阶段（例如廉署拘捕后保释候查），律师主动向 DPP 提供其未必知道的资料；这种情况少见，信要标 without prejudice，避免日后被用作对客户不利的证据；② **接受较轻控罪的认罪**；③ **撤回部分控罪、换取对其余控罪认罪**；④ **offer no evidence 换取签保**（O.N.E. B/O），这是最常见的一种〔L4T L82 "Now plea discussions or negotiations with the Department of Justice can arise in four"〕〔L4T L88 "First of all, when you ask the DPP not to charge your client with an offense, which you know"〕〔L4T L97 "you as the lawyer wish to persuade the DPP to accept a plea of guilty to a lesser charge,"〕〔L4T L106 "the DPP to drop some of those charges in return for a guilty plea to the remaining charge or"〕〔L4T L118 "offer no evidence against your client, in return from which your client agrees to be bound"〕。②③ 见 0D.4，④ 见 0C 与 0G.1；①本卡其余各节未展开，用法同 0G.1 的通用技巧。==
 
 ### 0B.4 折扣阶梯：认罪的时间价值（*Ngo Van Nam* 体系）
 
@@ -340,6 +343,26 @@ O.N.E. Bind Over 是本卡第一条协商轨道，目标是让案件**不以刑�
 > **Exam / Advocacy Formulation:** "If the Prosecution do not accept the offer, the earlier plea to the lesser offence is a nullity — Lee Wai Keung. However, following Lam Kai Man, we will place our client's offer and its basis squarely on the record today, so that if the lesser offence is ever proved at trial, the discount question can be properly argued."
 ==**【SG02录音补充｜Court One／Court Four 机制】** 提前认罪换庭的实务（无成文依据，教授执业经验）：**Court One 是各裁判法院的 head court**，管判刑／保释／mention 调度，副庭主审审讯；案件已定审讯又想提前认罪，**写信给 Court One 的 First Clerk**（排期权属法庭非控方），请求提前或换庭取答辩；**约 7 日经验线**——开审前约一周通知一般可移，少于约 7 天大概率留原审讯庭；裁判官个人口径有实务差异，选庭本身有战术意义〔SG2CAP L167〕。==
 
+### 0D.4 向律政司提出较轻或较少控罪：检控守则第 13 章与 Cross 五因素
+
+**守则的三项测试**：检控守则第 13 章规定，辩方请求以较少或较轻控罪认罪时须同时满足三项：(a) 有可采证据证明拟认的控罪；(b) 该控罪足以反映被指控行为的罪责；(c) 该控罪给法庭足够的量刑空间。认罪协商通常还要就呈交法庭的案情撮要达成一致，撮要不得扭曲可证事实或制造人为的量刑基础；谈不拢的事实可能要开 Newton 聆讯（→ 0E.3）〔📄PCODE p.30（印刷页28），第13.1–13.2段〕。讲座引用的正是本届下发的 2013 版这两页〔L4T L76 "operate, you will see a brief discussion of plea negotiation pages 28 to 29."〕；版本分歧见审计区 D-PCODEED。
+
+**控方自己的界限**：起诉时控罪须有证据支持、反映严重性、给法庭足够量刑权，且不得堆砌控罪或加控无证据支持的重罪来逼被告认轻罪（例：不能用撑不住的抢劫控罪逼认盗窃）〔L4T L856 "Prosecutors are actually in duty bound not to overload the charge sheet by which I mean"〕〔L4T L904 "Likewise the prosecutor should never bring a more severe a serious charge just to encourage the"〕。案件开始后出现新情况或新材料，控方有责任重新检视，但改变控罪结构需要有力理由（Cross 讲座，本层概述）。
+
+**请求接受较轻控罪时逐项写的五个因素**（Cross 讲座提出，非守则原文）〔L4T L955 "draw up your suspicion you address each of these factors namely one whether the reduced charge which"〕〔L4T L961 "is already before the court. Secondly whether the reduced charge actually reflects the basic"〕〔L4T L976 "whether the reduced charge will save a witness or witnesses particularly a victim particularly a"〕：
+
+| # | 因素 | 信里怎样写 |
+|---|---|---|
+| 1 | 较轻控罪有证据支持，且是现有控罪的合法替代罪 | 指出控方证据中支持较轻罪、而不足以证明原罪要件的部分；涉及 s.51 CPO 的替代罪结构见 0D.1 |
+| 2 | 较轻控罪反映被告的基本罪责 | 说明行为的核心是什么，较轻罪已经涵盖 |
+| 3 | 较轻控罪仍与罪行严重性相称，尤其有加重因素时 | 正面处理加重因素，不回避（→ 0G.1 讲座补充） |
+| 4 | 节省的时间与费用，相对于审讯的可能结果 | 写明可省去的审讯日数和证人 |
+| 5 | 可免除证人尤其是受害人出庭作证的压力 | 受害人身在海外、年长、身体欠佳时尤其有说服力 |
+
+**三条底线**：(i) 不能只以"方便"为理由；(ii) 客户坚称自己无罪的，律师不能就该控罪进行认罪协商（与 0B.2 的伦理处理并读）；(iii) 不得要求会扭曲事实、造成人为量刑基础的认罪安排，因为控方最终要对法庭负责，接受协议后可能须在公开法庭上说明理由——所以信里要把控方日后要向法庭交代的理由一并提供〔L4T L985 "accept a guilty plea just because it is convenient. Neither can you enter into a plea negotiation with"〕〔L4T L988 "you if your client maintains his or her innocence to the charge in respect of which a guilty plea"〕〔L4T L994 "a distortion of the facts and create an artificial basis for sentencing."〕〔L4T L1009 "he may have to justify the decision in open court."〕〔📄PCODE p.30（印刷页28），第13.2段〕。请求撤回部分控罪时，要说明余下控罪仍足以反映罪责、法庭仍有足够量刑权，并可指出能省去的时间、费用和海外证人出庭（Cross 讲座）。
+
+> 法源以检控守则第 13 章为准；Cross 讲座（自动转录）只作写法口径。
+
 ## 0E. 认罪有效性与认罪后争议：撤回门槛与 Newton 聆讯
 
 案件此刻已经认罪——或者客户刚说「我认罪，但是……」。这一节处理两条防线：第一，认罪本身是否有效（equivocal 与 unequivocal 之分、撤回须过的门槛）；第二，认罪之后案情撮要谈不拢怎么办（Newton 聆讯何时必须开、何时不必开、输了会怎样）。它与求情环节的分界在于：影响刑罚的事实争议走 Newton，而「根本否认犯罪」的争议是有效性问题，绝不能用量刑程序代替审讯。
@@ -436,6 +459,8 @@ SG02 的两份计分作业（各 6 分）把本卡的规则压进两封信里：
 10. **结尾与期限**：设合理答复截止（在下次聆讯前；具体日期按本案安排），注明联络方式，大律师签署〔GBO L14 "CONTENT & STRUCTURE Has an appropriate introduction and conclusion Begins by setting"；GBO L14–L16 "CONTENT & STRUCTURE Has an appropriate introduction and conclusion Begins by setting"〕。
 
 **七条行文红线**：(1) 不用 "my client"／"the Defendant"——直呼其名（"Mr Willy Ma"），客户化叙述〔SGS2 L247 "State in the introduction that Mr. / Mrs. / Ms. etc. is"〕；(2) 不自行称罪行 "minor"——轻微与否由检控官依守则得出〔SGS2 L251 "Review the Prosecution Code carefully – which considerations apply to your client"〕；(3) 不给法官上法律课、不堆案例〔GBO L14 "CONTENT & STRUCTURE Has an appropriate introduction and conclusion Begins by setting"〕；(4) 用谦抑表达（"I respectfully submit that…"）；(5) 赔偿或道歉不得未经指示作出；本届 LGS5 事实上要求研究赔偿、道歉与民事责任影响〔L5N L128–L130 "The DOJ sometimes asks for an apology to be made as a"〕；(6) **严禁同信混入认较轻罪要约**——本届题面明令本信只探索 O.N.E. Bind Over〔SGS2 L150 "NOTE: YOU ARE ONLY EXPLORING THE POSSIBILITY OF AN O.N.E. BIND OVER"〕；(7) 不披露辩护（含警诫会面中的任何辩解版本，→ 0G.5）〔L5N L126 "You should not reveal your Defence in the O.N.E. Bind Over letter"；L5S L85 "(1) Revealing the defence. Ask yourself these questions:"〕。字幕补充三则颗粒度口径：开首即让读者知道控罪、随函材料、客户愿意签保并同意案情及清白纪录；正文须针对本案、处理控方已知弱点、用 `complainant`／`alleged incident` 等中性语言，漏写 Without Prejudice 标签本身并非致命〔CAP-K5 L451–L619 "you have to personalize your letter to the circumstances of your client and this offense"；CAP-K5 L483–L499 "the defendant is willing to agree to be bound over and to admit the brief facts"；CAP-K5 L599–L619 "don't end up revealing the defense because that would probably do more harm than good"〕；导师针对 Willy 信明确要求**只请求 O.N.E. Bind Over**——这是本练习的聚焦要求，不推为所有实务协商的绝对禁令〔CAP-K5 L749–L784 "just stick to asking for the oni bind over"〕。
+
+==**【LGS04 讲座补充｜Grenville Cross：写给律政司的说服技巧】** 适用于四种协商情形（→ 0B.3）：① **语气克制、不批评**——批评检控决定或个案人员通常帮不了客户，除非决定明显不合理〔L4T L148 "Certainly in most cases, it will not assist the client to criticise the decision to prosecute,"〕；② **不以讼费相威胁**——"否则我们会追讨讼费"一类段落总是不明智，会让检控官站到对立面〔L4T L172 "you that we will be seeking costs against the prosecution in due course."〕〔L4T L175 "Now this is invariably an unwise thing to do."〕；③ **主打"决定之后出现的新情况"**——检控官不喜欢被告知决定错了，但愿意接收新资料；控方起诉时已知的事实（如被告年仅 17 岁）重提作用不大，要找控方当时不知道的（如客户已获海外医学院取录，定罪会令其失去学位）〔L4T L223 "But in my experience, they are certainly receptive to new information about the case or to a"〕〔L4T L232 "So that's the point to be emphasized, that since the decision to prosecute was made,"〕；④ **用证据撑起主张、让信能独立读懂**——以病情为理由就附医生报告；有一个直接支持的判例就引用并附上副本，而不是堆砌判例（与上面红线 (3) 及 SG02 录音"一个对题判例"一致）〔L4T L271 "offense in the first place, then obtain a medical report from a practitioner to that effect"〕〔L4T L277 "Again, if there is a particular legal authority which supports your submission, cite this"〕〔L4T L295 "by making it as self-contained as you can."〕；⑤ **要求要现实**——例如不能要求以认普通袭击换撤抢劫〔L4T L343 "are sensible he or she cannot grant, such as dropping a robbery charge in return for"〕；⑥ **知道谁在读**——多数信由高级助理刑事检控专员或 Chief Prosecutor (Operations) 处理，他们看惯了套话〔L4T L352 "DPP itself, but either by a senior assistant director of public prosecutions or by an officer"〕〔L4T L355 "who's called the chief prosecutor operations, much of whose day is spent studying these"〕；⑦ **站在检控官的位置**——他要顾及受害人（受害人不能否决，但意见会被充分考虑）、警方和法庭的反应；能说明处置对受害人有利（如免其出庭）、警方已表示不反对、或裁判官已在庭上表示案件适合签保，都会大大加分〔L4T L421 "And although they certainly cannot veto a prosecution decision, the prosecutors will always give"〕〔L4T L454 "to place yourselves in the prosecutor's shoes and, if possible, to anticipate the concerns"〕〔L4T L481 "the police have already indicated that they have no objection to what you are now proposing."〕〔L4T L493 "of the case, the magistrate may actually comment that the case is suitable for a binding, or"〕；⑧ **正视加重因素**——不能假装不存在，要承认后再论证为何仍应接受（例：雇员盗窃属违背信任，但可结合多年服务、行为一反常态、为支付妻子医药费等指示加以平衡）；有量刑指引的罪行要表明知道指引，没有指引的提醒每案按自身事实〔L4T L622 "Now, some offences are subject to sentencing guidelines which have been issued by the Court"〕〔L4T L664 "there are aggravating features to a case which are obvious."〕〔L4T L721 "acknowledge the point, the factors which are against your client,"〕；⑨ **选好重心**——有一个突出理由（如精神状况）就集中写它，不要用次要理由填充；没有突出理由时，明确以年龄、品格、前途等因素的综合效果立论〔L4T L1348 "single striking point but are relying instead upon the collective impact of all relevant"〕；⑩ **结尾表示愿意面谈**——表明可到律政司当面讨论，即使对方多半不会约见，也显示申请是认真的〔L4T L733 "to discuss the issues and to elaborate on the points made in a face-to-face meeting at the"〕。经验法则：罪行越严重，律政司越不会同意签保〔L4T L1288 "As a rule of thumb ladies and gentlemen you will need to keep in mind the more serious the offense"〕。以上为讲座口径，中文为本层概述。==
 
 ### 0G.2 Playbook B — Letter of Advice 八步法（律师致客户）
 
@@ -680,7 +705,7 @@ Frontmatter 保留在文件头：届别 2026-27、created 2026-09-29、材料快
 **⚠️ 未裁决冲突**
 
 - **D-BOSECT**「bind over 的法条依据」：一说 s.109I CPO〔L5N L110 "see s. 109I CPO."〕；另一说 Prosecution Code 10.7 写 s.61 Magistrates Ordinance〔📄PCODE p.25（印刷页23），第10.6–10.7段〕。现状：未裁决；本卡不把两处引用当作互相排斥，也不自行断定具体制裁路径完全相同；引用各自范围（0C.2）。
-- **D-PCODEED**「Prosecution Code 适用版本」：一说学生册题面指示查阅 2018 版〔SGS2 L187 "the Prosecution Code 2018 on the DOJ website"〕；另一说 Moodle 官方下发 PDF 扉页标为 2013 版〔📄PCODE p.1〕。现状：未裁决；已核对官网与库内 PDF 的 10.6–10.7 适当性措辞和六项因素一致；不宣称整册版本相同〔EXT L28–L29 "官网10.7仍以“particularly appropriate”"〕。
+- **D-PCODEED**「Prosecution Code 适用版本」：一说学生册题面指示查阅 2018 版〔SGS2 L187 "the Prosecution Code 2018 on the DOJ website"〕；另一说 Moodle 官方下发 PDF 扉页标为 2013 版〔📄PCODE p.1〕。现状：未裁决；已核对官网与库内 PDF 的 10.6–10.7 适当性措辞和六项因素一致；不宣称整册版本相同〔EXT L28–L29 "官网10.7仍以“particularly appropriate”"〕。 补注（2026-11-27）：LGS4 Cross 讲座引用的是 2013 版第 28–29 页〔L4T L76 "operate, you will see a brief discussion of plea negotiation pages 28 to 29."〕，与下发 PDF 一致；仍不据此裁决题面所说的 2018 版。
 - **D-BODATE**「Willy Ma O.N.E. 申请函落款日期」：一说 5 月 3 日（SGS2 题面大写指示）〔SGS2 L160 "writing this O.N.E. Bind Over letter on 3rd May 20XX"〕；另一说 4 月 29 日（SGS4 学生册 Brief 附件假设前任大律师于 29/04/20XX 撰写）〔SGS4 L130 "You can assume that the previous Counsel drafted an ONE B/O letter"〕。现状：未裁决；SG02 作业以题面 5 月 3 日为准，保留两处题面假设。
 - **D-WMSTMT**「Willy Ma 被捕时之陈述记录矛盾」：一说案情撮要写被捕警诫后保持沉默〔WM L392 "arrested and cautioned D for indecent assault. D remained silent."〕；另一说警员 PC 212 口供记录其当场声称「是意外」〔WM L286 "On the 25th April 20XX, upon instruction, I and my colleague WPC"〕。现状：未裁决；系控方证据内部瑕疵，审讯可利用，但 O.N.E. 申请信中严禁透露任何答辩理由。
 
@@ -693,6 +718,7 @@ Frontmatter 保留在文件头：届别 2026-27、created 2026-09-29、材料快
 - 【O-DEADLINE】计分作业统一死线无明文：题令两信 "handed in prior to SGS FOUR"〔SGS2 L156–L168 "COURSEWORK ASSESSED EXERCISES TO BE HANDED IN PRIOR TO SGS FOUR ON"〕；全日制场次日期不等于本人时段，本届提交安排回 SG02／SG04 入口核对，逾期后果无明文 → 0J 行 16。
 - 【O-CONFESS】LG6 供认接口未核读：答辩→供认耦合以 LG6 讲义为接口，本卡未定向核读；核读后补横向耦合与 07 卡、SG07 互链。
 - 【O-LOA20261018】具体刑期及要约：SG02 客户信量刑估计已由判词比较及个案评估补足；旧 AOABH 接洽的明确程度、基础及记录按真实材料判断；不用后来判决填早期预测。
+- 【O-L4T】LGS4 Cross 讲座转录（L4T）为本机自动转录、未人工校对（如 "pick-boxing"、"Lao Wai'u War" 即误识别）；讲座提到的扒窃量刑指引幅度未核，本卡不写数字。《The Accused》Part 1–4 为澳洲审讯录像，不作香港规则出处，本卡未吸收。
 <!-- END:open -->
 
 #### 复审修订记录（历史保留）
@@ -704,6 +730,7 @@ Frontmatter 保留在文件头：届别 2026-27、created 2026-09-29、材料快
 | 2026-10-10 | 09→06 并入与 §18 深化（一个母题一张卡）：09 Topic Supplement 实质并入（§9A 全节），09 稿引注码 CR4/CR5/CR7/CR8 按同文件改记 L4N/L5N/L7N/L8N、行号不变；§18 三件套；frontmatter 并入；图例补 BEGIN 边界并新增 L3N／L7N 两码；材料矩阵与 open 块并入；06 原 114KB 全文零删减；备份 `_workspace/backup-2026-10-10-8050-condensation/`。引注码映射：CR4→L4N；CR5→L5N；CR7→L7N；CR8→L8N。图例机器块当时仅有 END 无 BEGIN，致全卡 278 条「码未登记」结构性报错，本轮补齐。冲突核对：09 与 06 的规则口径未发现需并列登记的实质冲突；既有 D-BOSECT／D-PCODEED／D-BODATE／D-WMSTMT 保留。 | 用户 2026-10-10 指示；§8.3／§18 |
 | 2026-10-15 | LGS5 PT 字幕增量校核：协商时机与决定者、申请函颗粒度、本练习请求边界、案情撮要与 Newton 顺序——实质内容已于本轮重构原位熔合入 0C.1／0C.3／0G.1／0E.3（引注随迁）；校核说明保留于此。 | CAP-K5 字幕 |
 | 2026-10-18 | SG02 逐句校准接口与客户信/核对页分离：LoA 当前主述以 SG02 05 号文件为准（→ 0K.1）。 | SG02 同步 |
+| 2026-11-27 | LGS4 Cross 讲座转录吸收：0B.3 四种协商情形；新增 0D.4（检控守则第 13 章三项测试＋五因素＋三条底线）；0G.1 说服技巧十条；图例增 L4T；D-PCODEED 补注；open 增 O-L4T。原有正文未改。 | L4T；📄PCODE p.30 |
 
 #### SG 答案同步与链接留痕（历史保留）
 

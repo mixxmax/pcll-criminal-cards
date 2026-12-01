@@ -172,6 +172,7 @@ flowchart TD
 > | CR1 | LGS1 法院与检控 | 本届讲义 | 2026-27 |
 > | CR2 | LGS2 侦查启动及保释修订讲义 | 本届讲义 | 2026-27 |
 > | CR3 | LGS3 法律探访控罪移交 | 本届讲义 | 2026-27 |
+> | L3T | LGS3 Part 1 At the Police Station 逐页转录（本机自动转录，2026-11-26，未人工校对） | 本届讲义 | 2026-27 |
 > | CAP-K2 | PCLL8050 LGS2 PT | 本届讲义 | 2026-27 |
 > | WK2 | PCLL8050 LGS2本届修订讲义 | 本届讲义 | 2026-27 |
 > | CAP-K1 | PCLL8050 LGS1 PT | 本届讲义 | 2026-27 |
@@ -226,6 +227,8 @@ flowchart TD
 | ROI／书面陈述 | 问讯警员，R4/R5 双规管〔CR2 L433 "Rules 4 and 5: These rules describe how statements must be taken. R4 refers to the “essay” type of statement where the detained person"〕 | 逐字、宣读、更正、签署、声明五金；看不懂之文字上的签署效力〔CR2 L469 "(d) the statement should be signed. It is of no evidential value to obtain a signature to a document in another language that the"〕（机制归 12 卡） | R4/R5/D6 |
 | 录像会面 | 惯常做法取代同步书面记录〔CR2 L441 "R5(b) states that a contemporaneous written record of the interview must be kept (except where the interview is video recorded which is routinely done"〕 | 副本索取：属于 LGS3 明确项〔CR3 L216 "copies of any video recorded interviews"〕 | R5(b)；LGS3 Part 1 |
 | 律师 attendance note | 律师离署后即作〔CR3 L262 "Every meeting should be evidenced and recorded by the making of a full attendance note setting out: A summary of the facts of the"〕 | 来源／确切指示／所给建议／观感／下一步；与律师证词一并可成审讯证据〔CR3 L146 "Access is usually not denied indefinitely (What is the ultimate remedy if refused entry to client?) but any delay can be crucial, especially where"〕 | LGS3 Part 1 |
+
+==**【LGS3 Part 1 录音补充｜讲者对三项记录的口头强调】** 本届 LGS3 Part 1 讲课录音（Whitfort）与 CR3 讲义一致，另补三处用法：① **forthwith 的具体含义**——不得中途停车买饭盒或找其他证人，必须直接送交警署值日官；途中有停留时间，可作为质疑拘捕后处理的事实〔L3T L190 "So the police can't stop off and get a rice box or stop off and talk to another witness"〕；② **movement records 是客观证据**——客户声称在署内受虐待时，可用行动记录（谁探视、在哪里、曾否要求就医）客观还原经过〔L3T L244 "about what happened, you can use the movement records as an objective piece of evidence"〕；③ **Pol 153 是控方的证据**——客户签收后，警方会在审讯中用它证明客户明白自己的权利，所以律师要核实客户签字时是否真的被告知、拿到的是哪一份（→ 0D.2 律师核对动作）〔L3T L289 "use that document as evidence in the trial to show that your client understood his rights."〕。另：交出护照等条件警方不能自行施加，只能由裁判官命令（→ 05 卡）〔L3T L538 "of passport, which they're not allowed to impose themselves."〕。转录未经人工校对（如 "Poll 153" 即 Pol 153）。==
 
 ### 0B.4 获自由路径分支：三岔、48 小时与保释过渡边界
 ```mermaid
@@ -826,6 +829,7 @@ R4/5分别处理陈述取得及记录；客户应有阅读、更正等机会。�
 - **【O-T3｜2026-10-10】Pol 153 逐项原文与 D8 脚料的官方文本**：Pol 153 全 9 项原文未逐字核读原件（库内无可跑 PDF 抽取的验证环境）；第 2/3/7/8 项经 SG01AN 审核口径引用〔SG01AN L294 "非警员、且与疑犯同性别"；SG01AN L297 "To be given medical attention if you feel unwell"；SG01AN L330 "to be provided with drinking water upon request"〕；往届学生稿描述含 "remain silent" 与本届审核“未列沉默权”**并行登记、不裁决**〔OLD-EXLG L937 "Reflects the rights of an arrested person to remain silent"·往届仅参考；SG01AN L152 "确未列入沉默权"〕。D8 脚料（第三方代聘的私下通讯条件、信件与写作材料、副本"冻结"规则）以 OLD-EXLG L861–L877 往届学生稿为占位，官方 R&Ds 原文（R&D PDF Direction 8 全节）待逐字核。
 - **【O-T4｜2026-10-10】字幕 ASR "Chan Shu Leung" 与 *HKSAR v Chan Chu Leung* [2024] 的对应**：LGS1 字幕（CAP-K1 L682–L706）讲述近年澄清被告沉默权裁量之案件；）、往届学生稿记案名为 Chan Chu Leung（CA 与 CFA 两审全录）〔OLD-EXLG L2887 "HKSAR v. Chan Chu Leung"·往届仅参考〕；字面：ASR 拼写待按官方判案集核对；实体分析归 13 卡。
 - **【O-T5｜2026-10-10】未读取材料登记**：本届 LGS1/LGS2 课堂幻灯（SLIDES 两份 md）、Post LGS 2 补充录像（仅 webloc 快捷方式；讲义自示须在 LGS 3 前观看〔CR2 L893 "REMEMBER TO WATCH ANY POST LGS 2 SUPPLEMENTAL RECORDED VIDOES BEFORE LGS 3."〕）、pol_153e.pdf 原件、Rule 5D SPR 原件、Sample Charge 原件——均**未直接核读**，不以"已入本届目录"当已核；SG03（2026-10-14）用法律探访部分到货后按 Desk 回流清单回吐。
+- **【O-T6｜2026-11-27】LGS3 Part 1 录音**：本机自动转录（L3T）已入库；本卡只吸收 0B.3 后三处口头强调，其余内容与 CR3 讲义重合，未逐页比对。Parts 2–3 平台字幕（CAP-K3P2／K3P3）由 08 卡使用。
 
 
 <!-- END:open -->
@@ -882,6 +886,7 @@ SG02 Exercise1九问英文回答。本轮只增补可使用成果与接口，不
 
 - 2026-10-01：按本次用户要求新增topic体系稿，列明LG/SG辐射、材料快照及五原则；已有凝结正文未改写。
 - 2026-10-10：**深化重构（§18 全规格主卡）**——新增速读定位层（a 范围边界／b 术语定义／c 环节问题）、🗺️ 本卡地图（母题分支＋章节导航＋任务直达）、0B–0I 深节（总框架状态机、被捕告知与治愈、警署权利包、讯问记录义务、沉默权与知情决定、律师警署 playbook 与暗礁、0H.2"环节×不做或侵害×依据"总表＋获自由路径分支、SG01 Brief A/B 逐题映射与材料矩阵）；§1/§2/§4/§5/§6 五原则节实质化补强；frontmatter enrichment_snapshot 与 enriched 更新为 "2026-10-10"；原 27KB 全部内容（0A、§1–§8、§2026-10-04、§2026-10-05 字幕、open 块、§2026-10-05 复审、§2026-10-06 SG-USE 与 §2026-10-06 内容扩充）**逐字保留重排**（零删减），详见文末「2026-10-10 深化重构记录」。
+- 2026-11-27：吸收 LGS3 Part 1 本机转录（图例增 L3T）——0B.3 后新增录音补充一段（forthwith、movement records、Pol 153 的证据用途、警方不能扣护照）；open 增 O-T6。原有正文未改。
 > 制作时间：2026-10-01（Asia/Shanghai）；材料快照为制作时本地已入库文件。以 topic 为单位，编号是本课现行目录锚点，不限制辐射讲次。本文件是新增体系稿；相关旧卡的原文、引注和未决项仍保留。「学习建模／策略分析」是对已引规则的组织，不是新增法条或本届案情。
 
 > **2026-10-06 链接修复留痕**：按本机 Obsidian 内部链接解析修正编码、跨库或定位问题；本次仅调整链接与技术标注，原有正文行序保留。逐处记录见课程总库 `output/reviews/Obsidian Link Repair - 2026-10-06.md`。

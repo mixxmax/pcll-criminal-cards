@@ -89,7 +89,7 @@ SG课表安排:
 | 赔偿令（compensation order） | 赔偿令是定罪后命令被告向受害人赔偿人身伤害或财物损失的命令——区域法院及原讼庭依 s.73 CPO、裁判法院依 s.98《简易程序条例》（MO）（上限 $100,000）；它与被告自愿在求情中提出的赔偿不同：赔偿令是法庭强制命令、属可民事执行的判定债务，自愿赔偿只是求情因素。 | 〔CR8 L288 "Do not confuse this with the Defendant’s offer"〕 |
 | 归还令（restitution order） | 归还令（Restitution Order，s.84 CPO）是把被告非法占有的财物发还予真正有权管有者的命令，仅限区域法院与原讼庭；它解决的是“物归原主”的财产权问题，与赔偿令（补偿损失）和没收令（追缴利润）分属不同层面。 | 〔CR8 L306 "to return property to the person entitled to it"〕 |
 | 刑事破产令（Criminal Bankruptcy Order, CBO） | 刑事破产令在区域法院或原讼庭判处的罪行给他人造成逾 HK$150,000 的非人身伤害损失时，法庭可附加作出——本质是把民事破产机制引入刑事程序；它不可与赔偿令并存（赔偿属待评定而非算定额），且 s.84B 规定不能单独对 CBO 上诉。 | 〔CR8 L346 "a CBO and a Compensation Order cannot be combined"〕 |
-| 讼费（costs, CCCO） | 刑事案件的讼费没有普通法上的固有管辖，全部规则出自《刑事案件讼费条例》（CCCO，Cap. 492）——核心原则是“讼费随事件结果”（无罪者通常得费、定罪者通常不付），但并非自动产生，法庭须找到“特殊情况”才可判给控方讼费（详见 0K）。 | 〔OLD-LG99 L271 "Golden Rule : Not automatic upon conviction"·往届仅参考〕 |
+| 讼费（costs, CCCO） | 刑事案件的讼费没有普通法上的固有管辖，全部规则出自《刑事案件讼费条例》（CCCO，Cap. 492）——核心原则是“讼费随事件结果”（无罪者通常得费、定罪者通常不付），但并非自动产生，法庭须找到“特殊情况”才可判给控方讼费（详见 0K）。 | 〔OLD-LG99 L271 "Golden Rule : Not automatic upon conviction"·往届仅参考〕 | （以上依据往届材料口径，本届材料未见相反规定）
 | 失效定罪（spent conviction） | 失效定罪指初犯、刑罚不超 3 个月或罚款不超 $10,000、且 3 年内无新定罪三项同时满足时，定罪记录被标记为“spent”——记录并未消除、仍在卷宗内，量刑时法院仍可考虑，被告再犯时该记录亦可采纳为证据。 | 〔CR8 L704 "Spent convictions can be taken into account on sentencing"〕 |
 | 还押折抵（time on remand, s.67A CPO） | 还押折抵指被告候审讯或候判期间的司法羁押在法庭定出释放日期时计入刑期——实务由惩教署长计算而非法官逐日折算；法定折抵之外，法官对与未定罪指控相关的羁押等特殊期间保留酌情（*Iqbal Zahid*）。 | 〔CR8 L530 "the court does have a discretion to reduce sentence"〕 |
 | 减刑（remission, r.69 Prison Rules） | 减刑指被告实际服刑逾 30 日且表现勤勉良好时，惩教署长可准予至多 1/3 的刑期减免——但终身监禁不适用，国安罪犯还须署长信纳减刑不违国安利益（r.69(1A)）；它是“服刑中提前出狱”的行政减免，与还押折抵（判刑前已羁押计入）是两个不同阶段的优惠。 | 〔CR8 L1371 "eligible for up to a 1/3 remission of his sentence"〕 |
@@ -112,8 +112,8 @@ SG课表安排:
 | 总额检验 | 多罪案件中，法官先给每罪各自定刑，再决定并立或连续执行，最后以 totality 原则检验合计刑期是否反映全部罪责且不致 crushing。 | 〔CR8 L182 "Then the overall length of imprisonment may be reduced"〕 |
 | 附加命令 | 法官核查充公、没收、赔偿、归还、取消资格与刑事破产令是否被依法申请或自动跟随——没收令须控方申请（法院无主动权），赔偿令与被告自愿赔偿是两回事。 | 〔CR8 L334 "if no such application is made, then the court has no power to order confiscation"〕 |
 | 执行与记录 | 判刑后还押折抵、服刑减刑与失效定罪决定被告实际服刑长短与记录后果——还押折抵由惩教署长计算，减刑须表现良好，spent 记录仍可被量刑考虑。 | 〔CR8 L1371 "eligible for up to a 1/3 remission of his sentence"；CR8 L700 "The conviction is not erased but remains on their record"〕 |
-| 讼费 | 讼费不随胜败自动产生——控方定罪后索费须有特殊情况，辩方无罪或部分无罪时可依 CCCO 申请讼费，但须防控方以自招嫌疑等正面理由拒付。 | 〔OLD-LG99 L271 "Not automatic upon conviction"·往届仅参考〕 |
-| 上诉互动 | 判刑后双方各有时限——被告刑期上诉 28 日、律政司复核 21 日；辩方须从判刑理由中找可上诉错误，同时评估败诉可能招致的 loss of time 风险。 | 〔OLD-EXA L110 "within 28 days of sentencing"·往届仅参考〕 |
+| 讼费 | 讼费不随胜败自动产生——控方定罪后索费须有特殊情况，辩方无罪或部分无罪时可依 CCCO 申请讼费，但须防控方以自招嫌疑等正面理由拒付。 | 〔OLD-LG99 L271 "Not automatic upon conviction"·往届仅参考〕 | （以上依据往届材料口径，本届材料未见相反规定）
+| 上诉互动 | 判刑后双方各有时限——被告刑期上诉 28 日、律政司复核 21 日；辩方须从判刑理由中找可上诉错误，同时评估败诉可能招致的 loss of time 风险。 | 〔OLD-EXA L110 "within 28 days of sentencing"·往届仅参考〕 | （以上依据往届材料口径，本届材料未见相反规定）
 
 
 <!-- BEGIN:cite-legend -->
@@ -127,19 +127,12 @@ SG课表安排:
 > | CAP-K8 | LGS8 PT 2026-10-12 第一讲 Otter 合并稿（Part 1+Part 2 同晚；不是 Panopto，不含 10-13，不含全日制） | 本届讲义 | 2026-27 |
 > | CAP-K8A | 8050_LGS08_PT_200b61cf | 本届讲义 | 2026-27 |
 > | CAP-K8B | 8050_LGS08_PT_15fa49fc | 本届讲义 | 2026-27 |
-> | CAP-K8F1 | 8050_LGS08_FT_f284cfb5 | 本届讲义 | 2026-27 |
 > | CAP-K8F2 | 8050_LGS08_FT_3c96f4f9 | 本届讲义 | 2026-27 |
 > | S7 | 本届 SG07 学生册（题面） | 本届官方 | 2026-27 |
-> | SG7C | SG07 Classroom（任务总览与自拟上诉框架） | 凝结层 | 2026-27 |
-> | SG7A | SG07 Brief A Mohammed Q1–Q4 课堂答案 | 凝结层 | 2026-27 |
-> | SG7B | SG07 Brief B Donald Q1–Q3 课堂答案 | 凝结层 | 2026-27 |
-> | SG8C | SG08 Classroom（材料到货状态与大纲范围登记） | 凝结层 | 2026-27 |
 > | SG7REC | SG07课堂录音（Otter 2026-11-11，Brief A/B 教授讲授） | 本届讲义 | 2026-27 |
-> | SG8REC | SG08课堂录音（Otter 2026-11-18，上诉/复核教授讲授） | 本届讲义 | 2026-27 |
 > | OLD-LG8 | 往届（2025-26）LGS8 量刑讲义（1363 行；与本届大纲基本同构，差异见材料矩阵） | 往届官方 | 2025-26 |
 > | OLD-LG99 | 往届（2025-26）David Leung SC 嘉宾讲稿 Costs in Criminal Cases（645 行幻灯伴生 md；讼费规则库内唯一系统来源） | 往届官方 | 2025-26 |
 > | OLD-EXS | 往届学生稿·Set 2「Crim Lit - Sentencing」（55 行表格式应试笔记·非官方） | 往届学生稿 | 2025-26 |
-> | OLD-EXC | 往届学生稿·Set 2「Crim Lit - Costs」（32 行表格式应试笔记·非官方） | 往届学生稿 | 2025-26 |
 > | OLD-EXA | 往届学生稿·Set 2「Crim Lit - Appeals」（139 行表格式应试笔记·非官方；刑期上诉与讼费上诉条目源） | 往届学生稿 | 2025-26 |
 
 
@@ -195,18 +188,18 @@ flowchart LR
 
 | 你现在要做什么 | 直达章节 |
 |---|---|
-| 30 秒弄清范围/术语/每环任务 | [速读定位层](#速读定位层30-秒全景范围--术语--环节任务) |
+| 30 秒弄清范围/术语/每环任务 | [速读定位层](#%E9%80%9F%E8%AF%BB%E5%AE%9A%E4%BD%8D%E5%B1%82%EF%BC%8830%20%E7%A7%92%E5%85%A8%E6%99%AF%EF%BC%9A%E8%8C%83%E5%9B%B4%20%C2%B7%20%E6%9C%AF%E8%AF%AD%20%C2%B7%20%E7%8E%AF%E8%8A%82%E4%BB%BB%E5%8A%A1%EF%BC%89) |
 | LG8（10-12/13）上课跟堂 | 0B–0K 深节（母题图对照大纲目录） |
-| 给客户估刑 | [0C 启动点法](#0c-启动点法与量刑指引)＋0M.1 暗礁 1/3/4 |
+| 给客户估刑 | [0C 启动点法](#0C.%20%E5%90%AF%E5%8A%A8%E7%82%B9%E6%B3%95%E4%B8%8E%E9%87%8F%E5%88%91%E6%8C%87%E5%BC%95)＋0M.1 暗礁 1/3/4 |
 | 写求情陈词／提量刑请求 | 0D＋0E＋0H |
-| 答辩时机与较轻罪要约 | [0D 认罪折扣](#0d-认罪折扣分档时机与基数) |
-| 控方提了加刑申请 | [0F 法定加刑](#0f-法定加刑s27-osco-与-s56a-ddo) |
-| 客户多罪／有未决案 | [0G 并串与总额](#0g-多罪并串tic-与总额原则) |
-| 想求非监禁／缓刑 | [0H 非监禁与设施类](#0h-非监禁与设施类选择)（先核 Schedule 3） |
-| 判后要评上诉／诉费 | [0L 上诉互动](#0l-上诉量刑互动从判刑理由倒推跨卡互指接口)＋[0K 讼费](#0k-讼费ccco) |
-| 考前扫高频失误 | [0M.1 暗礁](#0m-实务暗礁与核对清单)＋[0N 总表](#0n-环节不做后果链依据-总表索引) |
-| 准备 SG07（11-11） | [0O.1 SG07 应用](#0o1-sg072026-11-11题面已入库量刑讼费上诉的上游应用)＋0F／0G／0K／0L |
-| 准备 SG08（11-18） | [0O.2 SG08 应用](#0o2-sg08判后救济与上诉实战已全量移交-card-16)＋0L（上诉框架主体待 LGS9/10） |
+| 答辩时机与较轻罪要约 | [0D 认罪折扣](#0D.%20%E8%AE%A4%E7%BD%AA%E6%8A%98%E6%89%A3%EF%BC%9A%E5%88%86%E6%A1%A3%E3%80%81%E6%97%B6%E6%9C%BA%E4%B8%8E%E5%9F%BA%E6%95%B0) |
+| 控方提了加刑申请 | [0F 法定加刑](#0F.%20%E6%B3%95%E5%AE%9A%E5%8A%A0%E5%88%91%EF%BC%9As.27%20OSCO%20%E4%B8%8E%20s.56A%20DDO) |
+| 客户多罪／有未决案 | [0G 并串与总额](#0G.%20%E5%A4%9A%E7%BD%AA%E5%B9%B6%E4%B8%B2%E3%80%81T.I.C.%20%E4%B8%8E%E6%80%BB%E9%A2%9D%E5%8E%9F%E5%88%99) |
+| 想求非监禁／缓刑 | [0H 非监禁与设施类](#0H.%20%E9%9D%9E%E7%9B%91%E7%A6%81%E4%B8%8E%E8%AE%BE%E6%96%BD%E7%B1%BB%E9%80%89%E6%8B%A9)（先核 Schedule 3） |
+| 判后要评上诉／诉费 | [0L 上诉互动](#0L.%20%E4%B8%8A%E8%AF%89%E9%87%8F%E5%88%91%E4%BA%92%E5%8A%A8%EF%BC%9A%E4%BB%8E%E5%88%A4%E5%88%91%E7%90%86%E7%94%B1%E5%80%92%E6%8E%A8%EF%BC%88%E8%B7%A8%E5%8D%A1%E4%BA%92%E6%8C%87%E6%8E%A5%E5%8F%A3%EF%BC%89)＋[0K 讼费](#0K.%20%E8%AE%BC%E8%B4%B9%EF%BC%88CCCO%EF%BC%89) |
+| 考前扫高频失误 | [0M.1 暗礁](#0M.%20%E5%AE%9E%E5%8A%A1%E6%9A%97%E7%A4%81%E4%B8%8E%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95)＋[0N 总表](#0N.%20%E7%8E%AF%E8%8A%82%C3%97%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%E9%93%BE%C3%97%E4%BE%9D%E6%8D%AE%20%E6%80%BB%E8%A1%A8%EF%BC%88%E7%B4%A2%E5%BC%95%EF%BC%89) |
+| 准备 SG07（11-11） | [0O.1 SG07 应用](#0O.1%20SG07%EF%BC%882026-11-11%EF%BC%9B%E9%A2%98%E9%9D%A2%E5%B7%B2%E5%85%A5%E5%BA%93%EF%BC%89%EF%BC%9A%E9%87%8F%E5%88%91%EF%BC%8F%E8%AE%BC%E8%B4%B9%E4%B8%8A%E8%AF%89%E7%9A%84%E4%B8%8A%E6%B8%B8%E5%BA%94%E7%94%A8)＋0F／0G／0K／0L |
+| 准备 SG08（11-18） | [0O.2 SG08 应用](#0O.2%20SG08%EF%BC%88%E5%88%A4%E5%90%8E%E6%95%91%E6%B5%8E%E4%B8%8E%E4%B8%8A%E8%AF%89%E5%AE%9E%E6%88%98%E5%B7%B2%E5%85%A8%E9%87%8F%E7%A7%BB%E4%BA%A4%20Card%2016%EF%BC%89)＋0L（上诉框架主体待 LGS9/10） |
 
 ## 0B. 量刑程序与原则：从定罪到宣读判刑理由
 
@@ -280,7 +273,7 @@ flowchart LR
 - **减刑（remission）**：被告实际服刑逾 30 日（经 s.67A 折抵还押后的刑期）且表现勤勉、行为良好时，惩教署长可准予至多 1/3 的减刑，但减后剩余刑期不得少于 31 日；释放日期由惩教署长计算而非法官。r.69 减刑规则不适用于终身监禁；国安罪犯须经惩教署长信纳减刑不违国安利益方可获减刑（r.69(1A)，具追溯力，署长拒绝减刑的须每年复核）〔CR8 L1371 "the proviso to r.69(1)"；CR8 L1373 "Rule 69 does not apply to a life sentences."；CR8 L1375 "must not be granted remission unless the Commissioner is satisfied"〕。
 - **失效定罪（spent conviction）**：ROO 规定三项条件同时满足方可失效——属初犯、刑罚不超过 3 个月或罚款不超过 $10,000、且 3 年内无新定罪。“spent”并不等于清白记录或 good character：定罪记录仍在卷宗内，只是被标记为“spent”；量刑时法院仍可考虑（s.3(3) ROO）；若再犯，该记录可采纳为证据（s.3(4)）；法官亦可视公正需要酌情准许控方就该记录盘问（s.3(2)）〔CR8 L700 "The conviction is not erased but remains on their record"；CR8 L704–L708 "Spent convictions can be taken into account on sentencing"〕。
 
-**总表索引**：判刑启动与求情环节“不做／做错”的后果链，见 [0N 总表](#0n-环节不做后果链依据-总表索引) 行 1（候报告保释）、行 10（不核记录与前科）、行 11（求情踩界）；上诉接口见行 13–14。
+**总表索引**：判刑启动与求情环节“不做／做错”的后果链，见 [0N 总表](#0N.%20%E7%8E%AF%E8%8A%82%C3%97%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%E9%93%BE%C3%97%E4%BE%9D%E6%8D%AE%20%E6%80%BB%E8%A1%A8%EF%BC%88%E7%B4%A2%E5%BC%95%EF%BC%89) 行 1（候报告保释）、行 10（不核记录与前科）、行 11（求情踩界）；上诉接口见行 13–14。
 
 ## 0C. 启动点法与量刑指引
 
@@ -451,7 +444,7 @@ xychart-beta
 
 ### 0F.2 定义关：specified offence 与 organized crime
 
-- **specified offence（指明罪行）**：指 Schedule 1／2 所列罪名，以及就这些罪行犯的共谋、煽动、企图或协助教唆。讲义附两表摘录——Sch.1 含谋杀、绑架、非法禁锢、DDO s.4/4A/6、Theft Ordinance ss.9–24 多项、强奸、Cap.212 s.17 等；Sch.2 含误杀、conspiracy to defraud、aggravated burglary（s.12 TO）、Cap.212 s.19、insider dealing 等〔CR8 L1214–L1271 "Offences Relevant to Definitions of Organized Crime and Specified Offence"〕。**SG07 对口**：爆窃（TO s.11(1)）确在 Sch.1 摘录〔CR8 L1245 "burglary"〕。
+- **specified offence（指明罪行）**：指 Schedule 1／2 所列罪名，以及就这些罪行犯的共谋、煽动、企图或协助教唆。讲义附两表摘录——Sch.1 含谋杀、绑架、非法禁锢、DDO s.4/4A/6、Theft Ordinance ss.9–24 多项、强奸、Cap.212 s.17 等；Sch.2 含误杀、conspiracy to defraud、aggravated burglary（s.12 TO）、Cap.212 s.19、insider dealing 等〔CR8 L1214–L1271 "Offences Relevant to Definitions of Organized Crime and Specified Offence"〕。**SG07 对口**：爆窃（TO s.11(1)）确在 Sch.1 摘录〔CR8 L1245 "| burglary | burglary |"〕。
 - **organized crime（有组织犯罪）**：须是 Schedule 1 罪行，且符合下列其中一项——(a) 与特定三合会相关；(b) 与 2 人以上的结社活动相关、为犯 ≥2 项 Sch.1 罪行而结成、涉及实质策划与组织；或 (c) 由 2 人以上所犯、涉及实质策划与组织，且涉及死亡或其重大风险、严重身心伤害或其重大风险、或严重剥夺自由〔CR8 L1198–L1210 "involves substantial planning and organization"〕。**单人犯案**：(b)(c) 在主体上难成立（被告人单独行事；SG07 自拟框架同旨，非官方）〔S7 L72 "for burglary of three neighbouring offices"〕。
 
 ### 0F.3 Tam Wai-pio 四步与幅度参照
@@ -504,7 +497,7 @@ xychart-beta
 
 **算术示例（实务推演）**：被告两罪分别经起点与折扣后应判 2 年——若法院认为两罪事实关联但各自独立增加罪责，可采用 `partially concurrent`（部分并期）：两罪各判 2 年，命其中 1 年与另罪并期执行、另 1 年分期执行，实际执行合共 3 年而非 4 年（全分期 4 年过重、全并期 2 年过轻，法官不压低单项起点而调执行方式）；若两罪属同一交易且罪责轻微，则可全部并立、实际只服较长的 2 年。总额检验的落点永远是"实际执行年限"而非"判词上的年数相加"——这正是求情时必须正面计算并陈述的数字。 〔CR8 L174–L184 "The Totality principle ensures the Defendant is not punished twice"〕
 
-==**【SG07录音补充｜2026-11-11】** 教授把 totality 上诉点拆成两步写：① **先引权威定原则**——*HKSAR v Brian Alfred Hall* [2013] 5 HKC 202（同一交易原则：属一宗连续事件的罪行并期执行是默认起点，分期须交代理由）与 *HKSAR v Ngai Yiu Ching* [2011] 5 HKLRD 619（"cannot be overstated"）；② **再落到本案数字**——指出法官未合并计算、未说明分期理由即构成可上诉的原则错误，别只写"刑期过重"。Form 8 加刑锚点顺带登记：*HKSAR v Junaid Ahmed* [2018] HKCA 159 的 20 个月档位〔SG7REC L534–542 "totality needs to be taken into account…failed to consider"、L562〕。==
+==**【SG07录音补充｜2026-11-11】** 教授把 totality 上诉点拆成两步写：① **先引权威定原则**——*HKSAR v Brian Alfred Hall* [2013] 5 HKC 202（同一交易原则：属一宗连续事件的罪行并期执行是默认起点，分期须交代理由）与 *HKSAR v Ngai Yiu Ching* [2011] 5 HKLRD 619（"cannot be overstated"）；② **再落到本案数字**——指出法官未合并计算、未说明分期理由即构成可上诉的原则错误，别只写"刑期过重"。Form 8 加刑锚点顺带登记：*HKSAR v Junaid Ahmed* [2018] HKCA 159 的 20 个月档位〔SG7REC L534 "totality needs to be taken into account, especially given the way these burglaries"〕〔SG7REC L542 "the judge has failed to consider that in effect of three offenses"〕〔SG7REC L562 "depends if it says if it's a clear record in Hong Kong or not"〕。==
 
 ### 0G.3 T.I.C.（一并考虑）
 
@@ -702,21 +695,21 @@ flowchart TD
 
 > **承接**：定罪或无罪之后还有钱的后果——刑事讼费无固有管辖、全靠 CCCO，本节按辩方／控方／上诉／wasted costs 四条线展开，往届材料承重。
 
-> **来源（2026-11-09）**：本届 LGS10 讲义将讼费入口指回嘉宾课与条例，见〔CR10 L725 "s. 113 MO, s. 19 CCCO and s. 31 HKCFAO"〕；本案以 Cap.492、Cap.492A、现有判词及检控守则为规则，往届嘉宾课补例子。R8 控方讼费。
+> **来源（2026-11-09）**：本届 LGS10 讲义将讼费入口指回嘉宾课与条例，见〔CR10 L723 "See the Notes from the Guest Lecture on Costs and the provisions of s. 113 MO, s. 19 CCCO"〕；本案以 Cap.492、Cap.492A、现有判词及检控守则为规则，往届嘉宾课补例子。R8 控方讼费。
 
 ### 0K.1 框架：CCCO 的适用面与总原则
 
-- **权源**：刑事案件的讼费**没有普通法上的固有管辖**，必须出自成文法——即《刑事案件讼费条例》（CCCO，Costs in Criminal Cases Ordinance，Cap. 492，1997-01-17 起施行）〔OLD-LG99 L20–L33 "Costs in Criminal Cases Ordinance, Cap. 492"·往届仅参考〕。
-- **时际**：只适用于 1997-01-17 后所犯罪行的程序（s.25；看控罪书罪行日非审讯日：*Heung Chin Tong*）〔OLD-LG99 L22–L27 "Came into operation on 17 January 1997"·往届仅参考〕。
-- **CFA**：CCCO 不及 CFA；CFA 讼费由 s.43 HKCFAO 管，但 CCCO 一般原则仍适用（*Egan*）〔OLD-LG99 L31–L33 "CCCO does not apply to the Court of Final Appeal"·往届仅参考〕。
-- **流产审讯**：陪审团解散的 aborted trial 不属“is not tried for the offence”（s.4）——该阶段无讼费管辖（*Chen Keen*，CA 撤销、CFA 维持）〔OLD-LG99 L39–L42 "An aborted trial (jury discharge) does not fall within"·往届仅参考〕。
-- **s.15 总原则**：讼费随事件结果（无罪释放被告得费）；非惩罚而属补偿（indemnity principle）；须在支付能力之内〔OLD-LG99 L47–L50 "Costs follow the event (costs to D on acquittal)"·往届仅参考〕。
+- **权源**：刑事案件的讼费**没有普通法上的固有管辖**，必须出自成文法——即《刑事案件讼费条例》（CCCO，Costs in Criminal Cases Ordinance，Cap. 492，1997-01-17 起施行）〔OLD-LG99 L20–L33 "Costs in Criminal Cases Ordinance, Cap. 492"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **时际**：只适用于 1997-01-17 后所犯罪行的程序（s.25；看控罪书罪行日非审讯日：*Heung Chin Tong*）〔OLD-LG99 L22–L27 "Came into operation on 17 January 1997"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **CFA**：CCCO 不及 CFA；CFA 讼费由 s.43 HKCFAO 管，但 CCCO 一般原则仍适用（*Egan*）〔OLD-LG99 L31–L33 "CCCO does not apply to the Court of Final Appeal"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **流产审讯**：陪审团解散的 aborted trial 不属“is not tried for the offence”（s.4）——该阶段无讼费管辖（*Chen Keen*，CA 撤销、CFA 维持）〔OLD-LG99 L39–L42 "An aborted trial (jury discharge) does not fall within"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **s.15 总原则**：讼费随事件结果（无罪释放被告得费）；非惩罚而属补偿（indemnity principle）；须在支付能力之内〔OLD-LG99 L47–L50 "Costs follow the event (costs to D on acquittal)"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 - **⚠️ 对账（与 EX01 H 组）**：上句"讼费随事件结果"指无罪被告可获讼费；被定罪被告的讼费**不随结果**，只在例外情况下才判（招致怀疑、拖延程序、完全无理的辩护），应为补偿而非惩罚，并须考虑支付能力〔R22 L169 "Costs should only be awarded against a convicted D under s. 12 CCCO, in exceptional circumstances."〕〔R22 L171 "Costs under the CCCO should not be punitive but compensatory in nature"〕〔L12N L116 "the TJ should have considered whether the defendant had the financial means"〕。
 
 ### 0K.2 辩方讼费（无罪／部分无罪）
 
-- **MC 四种情形（s.3(1)）**：不提呈／中止、撤销或无罪释放等；上限 $30,000 或评定（s.3(2)）；测试沿 *Kwok Moon-yan*〔OLD-LG99 L54–L60 "HK$30,000 (unless agreed) or taxation"·往届仅参考〕。
-- **一般规则**（*Chan Kam Ching*，FACC）：被告获判无罪释放后，法庭通常会判给其讼费，**除非存在正面理由**（positive reasons）——最常见的是被告自招嫌疑，即其行为足以在调查阶段、审讯中或此前已构成检控的背景。但法庭**不得**以任何与无罪裁决相悖的方式行使讼费裁量权——**永远不可以**“本应定罪”为由而拒绝批出讼费〔OLD-LG99 L185–L205 "the court normally makes a costs order in favour of the accused"·往届仅参考〕。
+- **MC 四种情形（s.3(1)）**：不提呈／中止、撤销或无罪释放等；上限 $30,000 或评定（s.3(2)）；测试沿 *Kwok Moon-yan*〔OLD-LG99 L54–L60 "HK$30,000 (unless agreed) or taxation"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **一般规则**（*Chan Kam Ching*，FACC）：被告获判无罪释放后，法庭通常会判给其讼费，**除非存在正面理由**（positive reasons）——最常见的是被告自招嫌疑，即其行为足以在调查阶段、审讯中或此前已构成检控的背景。但法庭**不得**以任何与无罪裁决相悖的方式行使讼费裁量权——**永远不可以**“本应定罪”为由而拒绝批出讼费〔OLD-LG99 L185–L205 "the court normally makes a costs order in favour of the accused"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 - **法庭可拒绝批出讼费的五类正面理由**（无罪释放后法院仍可凭"positive reason"拒绝判给讼费；每一类都须由控方／法庭正面论证，辩方逐项拆招）：
  (1) **自招嫌疑（incrimination）**：被告在调查或审讯阶段的言行足以令一名理性侦探合理怀疑其有罪——例如案发后自认参与、提供与证据吻合的细节、企图转移赃物。法院看的是"言行本身是否构成检控背景"，而非被告后来是否被定罪；此理由最常见也最难反驳，因为它与无罪裁决并不冲突。
  (2) **误导控方高估案情**：被告或其代表作出足以令控方误判证据强度的陈述或行为（如虚假不在场证明、隐瞒关键事实致控方坚持检控），使控方耗费本不必要的讼费。
@@ -724,41 +717,41 @@ flowchart TD
  (4) **有可及早提出的良好解释而迟迟不提**：*Tsang Chiu Hung* 的分界线是本卡最常考的点——关键在于区分**实体抗辩**与**程序突袭**：若被告在警署调查阶段行使法定的保持缄默权（`right to silence`），留到正审才提出实体事实抗辩（如不在场、不知情）并最终脱罪，他**绝不因此丧失获判讼费的权利**——缄默是权利，行使权利不是浪费；反之，若被告手握与缄默权无关的**管辖权或程序技术绝杀理由**（如搜查令欠妥、管辖异议），本可及早发出律师信指出以终止诉讼，却故意拖到正审才突袭、令控方白白耗费讼费，法庭才可认定存在拒绝批出讼费的正面理由。区分标准是"抗辩的性质"而非"提出的早晚"本身。
  (5) **判给讼费将构成“affront to the administration of justice”（冒犯司法公正）**：*Wong Tak Keung*／*Chan Yau Hei*——在极端个案中，法庭认为判给费用会对司法公正造成冒犯时（例如被告行为虽构成检控背景但情节轻微、或控方程序本身有瑕疵），法庭可拒绝批出讼费。此为兜底性质且罕用的裁量。
 - **撤回控罪的讼费**（*Lam Chiu Fong (No 2)*／*Chan Hok Pan* 的分析框架）：控方中途撤控时，被告是否应得讼费不能只看"赢了"，而要还原撤控当时的信息状态——因为控方撤控时**尚未经过正审盘问**，法院手上没有证人证言可供全面衡量，只能在不另开证据聆讯的前提下（否则会令 court lists be clogged、堵塞排期）作出费用裁量。故法庭按五步考察：(i) **撤回理由**——是证据不足、证人失踪、法律技术问题还是策略性改控？理由越接近"本不该检控"，越倾向判费；(ii) **拟议证据的强度**——控方原本准备出庭的证据若明显薄弱，说明检控欠缺基础；(iii) **是否有独立来源证据**——除被告口供或程序瑕疵外，控方是否另有不依赖被告的客观证据链支撑其原有立场；(iv) **双方无争议的客观事实与被告行为表现**——如被告案发后的即时反应、合作程度、有无自招嫌疑；(v) **程序公平**——控方是否须预期辩方会申请讼费而事先备妥理由。五步合观：若撤控源于控方证据基础本身就不足，法院倾向判给被告费用；若撤控只是策略调整且证据仍强，被告自招嫌疑的风险则可能抵销。控方在撤控时务必预期费用申请并备妥理据，否则只能在信息不全的情况下被动应对。
-- **部分无罪**：当被告面对多项控罪，其中部分控罪被控方撤回（或获判无罪）、其余控罪被定罪时，**被告**仍可依《刑事案件讼费条例》（`CCCO`）`s.6`，专门针对被撤回的那部分控罪向法庭申请**辩方讼费**；但若**控方**证明存在拒绝批出讼费的正面理由（`positive reasons`——例如被告就该罪自招嫌疑，或辩方并未因该项被撤控罪产生额外独立的抗辩开支，*Chow Chi Wai*：定罪罪名的事实同时构成对获判无罪之控罪的嫌疑；*梁玥晴*：无论如何都须传召的证据），**法庭**则可拒绝批出**该部分讼费**〔OLD-LG99 L233–L237 "subject to argument of “existence of positive reasons"·往届仅参考〕。
-- **讼费程序（Hui Yui Sang, CFA）**：终审法院确立的程序是——无罪裁决宣读后，辩方律师应即时表示是否申请讼费；控方须表明是否反对及所依据的事实；双方应即场备妥陈词；法官须精确说明其裁量理由与所依赖的事实〔OLD-LG99 L219–L229 "Immediately after a not guilty verdict is delivered"·往届仅参考〕。
-- **迟申请**：法院“loath to entertain”；额外聆讯的 wasted costs 或可抵销所得〔OLD-LG99 L241–L250 "loath to entertain such application"·往届仅参考〕。
-- **金额面**：亲身诉讼被告只得收入损失与交通费（*Li Koi-hop*）；辩方讼费**不含**与拘捕相关及附随费用（*Stephen Chan*）〔OLD-LG99 L209–L215 "only entitled to his loss of income and travelling expenses"·往届仅参考；OLD-LG99 L403–L405 "does NOT include costs related to and incidental to the arrest"·往届仅参考〕。
+- **部分无罪**：当被告面对多项控罪，其中部分控罪被控方撤回（或获判无罪）、其余控罪被定罪时，**被告**仍可依《刑事案件讼费条例》（`CCCO`）`s.6`，专门针对被撤回的那部分控罪向法庭申请**辩方讼费**；但若**控方**证明存在拒绝批出讼费的正面理由（`positive reasons`——例如被告就该罪自招嫌疑，或辩方并未因该项被撤控罪产生额外独立的抗辩开支，*Chow Chi Wai*：定罪罪名的事实同时构成对获判无罪之控罪的嫌疑；*梁玥晴*：无论如何都须传召的证据），**法庭**则可拒绝批出**该部分讼费**〔OLD-LG99 L233–L237 "subject to argument of “existence of positive reasons"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **讼费程序（Hui Yui Sang, CFA）**：终审法院确立的程序是——无罪裁决宣读后，辩方律师应即时表示是否申请讼费；控方须表明是否反对及所依据的事实；双方应即场备妥陈词；法官须精确说明其裁量理由与所依赖的事实〔OLD-LG99 L219–L229 "Immediately after a not guilty verdict is delivered"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **迟申请**：法院“loath to entertain”；额外聆讯的 wasted costs 或可抵销所得〔OLD-LG99 L241–L250 "loath to entertain such application"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **金额面**：亲身诉讼被告只得收入损失与交通费（*Li Koi-hop*）；辩方讼费**不含**与拘捕相关及附随费用（*Stephen Chan*）〔OLD-LG99 L209–L215 "only entitled to his loss of income and travelling expenses"·往届仅参考；OLD-LG99 L403–L405 "does NOT include costs related to and incidental to the arrest"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 > **Exam / Advocacy / Drafting Formulation:** "On acquittal, costs follow the event unless the prosecution establishes a positive reason — and that reason must not contradict the verdict itself."（自拟考场口径；规则出处见 0K.1–0K.2 各行引注）
 
 ### 0K.3 控方讼费（定罪后）
 
-- **条文**：Part III CCCO——s.11（简易程序）／s.12（可公诉罪；SG7C 标注本案适用面）〔OLD-LG99 L268–L272 "Not automatic upon conviction"·往届仅参考〕。
-- **金科玉律**：控方讼费**绝不随定罪自动产生**——法庭必须找到“特殊情况”（即控方的支出超出通常刑事程序所需的费用，*Chan Chor*）。*Chan Kwok-wah* 确立：并非每个被定罪的被告都须支付讼费；因为要求控方举证是被告的基本宪法性权利，若仅因被告行使不认罪的权利就令其付费，等于间接剥夺该权利。因此法庭须寻找“特殊情况”——例如控方故意刁难证人、故意拖延程序、或坚持传召证明显然无可争议的琐事〔OLD-LG99 L272–L280 "Not every defendant who was convicted was required to pay costs"·往届仅参考〕。*Yuen Ming-sing*：不应让被告受“败则付费”的威吓；但无理拖延审讯者可恰当付〔OLD-LG99 L284–L288 "not worded in a manner that costs should automatically follow the event"·往届仅参考〕。*Man Chai Wah*：被告有权要控方证明案件；**仅例外情况**应付费〔OLD-LG99 L332–L338 "It is only in exceptional circumstances"·往届仅参考〕。
+- **条文**：Part III CCCO——s.11（简易程序）／s.12（可公诉罪；SG7C 标注本案适用面）〔OLD-LG99 L268–L272 "Not automatic upon conviction"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **金科玉律**：控方讼费**绝不随定罪自动产生**——法庭必须找到“特殊情况”（即控方的支出超出通常刑事程序所需的费用，*Chan Chor*）。*Chan Kwok-wah* 确立：并非每个被定罪的被告都须支付讼费；因为要求控方举证是被告的基本宪法性权利，若仅因被告行使不认罪的权利就令其付费，等于间接剥夺该权利。因此法庭须寻找“特殊情况”——例如控方故意刁难证人、故意拖延程序、或坚持传召证明显然无可争议的琐事〔OLD-LG99 L272–L280 "Not every defendant who was convicted was required to pay costs"·往届仅参考〕。*Yuen Ming-sing*：不应让被告受“败则付费”的威吓；但无理拖延审讯者可恰当付〔OLD-LG99 L284–L288 "not worded in a manner that costs should automatically follow the event"·往届仅参考〕。*Man Chai Wah*：被告有权要控方证明案件；**仅例外情况**应付费〔OLD-LG99 L332–L338 "It is only in exceptional circumstances"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 **攻防拆解**：控方索费的正当性基础是"被告逾越了其宪法性权利所需的最低限度"——被告不认罪、要求控方举证是基本权利，法庭不能因行使该权利本身就罚费。故辩方应对控方费的攻击点有三：(i) 指出本案没有"特殊情况"——控方支出均在通常程序范围；(ii) 若被告认罪，主张其处理调查／检控完全正常、无滥用；(iii) 数额面主张顾及被告财力（*Wai Sau-cheong* 从 $3,000 减至 $500 即此理）。
-- **认罪者**：*Chan Kwok-hung*——认罪后判费非正常；只有被告处理调查／检控构成**滥用**致控方产生本不必要的额外费用时方可（$40,000 因无依据被撤）〔OLD-LG99 L305–L315 "should not normally be made"·往届仅参考〕。
-- **亲身诉讼**：以琐碎不负责任方式进行辩护不因无律师指导而豁免——但行使宪法性举证权利不因 LIP 而被罚〔OLD-LG99 L298–L301 "not entitled to unlimited use of the limited resources"·往届仅参考〕。
-- **金额与财力**：依 s.11(2)，讼费上限为 $30,000 或由评定程序决定；**法庭必须顾及被告的财力**（*Harkishindas*；*Wai Sau-cheong* 案中即由 $3,000 减至 $500）。讼费不包括执法机关的侦查或拘捕费用（*Lui Kin Hong*）。法援被告另有 s.16 规定：(1) 法律援助署（DLA）不支付控方讼费；(2) 除 (3) 项外，法援被告无须支付讼费〔OLD-LG99 L380–L393 "MUST HAVE REGARD TO D’S MEANS"·往届仅参考〕。
-- **“incurred by him”（s.15(a)）**：由第三人代付也可获补偿——看被告是否最终负责（*Miller & Glennie*；*Lam Lai Wah* 三步，雇主／保险公司／亲属代付场景）〔OLD-LG99 L415–L434 "responsible or liable for the costs"·往届仅参考〕。
+- **认罪者**：*Chan Kwok-hung*——认罪后判费非正常；只有被告处理调查／检控构成**滥用**致控方产生本不必要的额外费用时方可（$40,000 因无依据被撤）〔OLD-LG99 L305–L315 "should not normally be made"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **亲身诉讼**：以琐碎不负责任方式进行辩护不因无律师指导而豁免——但行使宪法性举证权利不因 LIP 而被罚〔OLD-LG99 L298–L301 "not entitled to unlimited use of the limited resources"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **金额与财力**：依 s.11(2)，讼费上限为 $30,000 或由评定程序决定；**法庭必须顾及被告的财力**（*Harkishindas*；*Wai Sau-cheong* 案中即由 $3,000 减至 $500）。讼费不包括执法机关的侦查或拘捕费用（*Lui Kin Hong*）。法援被告另有 s.16 规定：(1) 法律援助署（DLA）不支付控方讼费；(2) 除 (3) 项外，法援被告无须支付讼费〔OLD-LG99 L380–L393 "MUST HAVE REGARD TO D’S MEANS"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **“incurred by him”（s.15(a)）**：由第三人代付也可获补偿——看被告是否最终负责（*Miller & Glennie*；*Lam Lai Wah* 三步，雇主／保险公司／亲属代付场景）〔OLD-LG99 L415–L434 "responsible or liable for the costs"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 ### 0K.4 上诉案件的讼费（双方）
 
 > **完整上诉讼费体系**：关于二审及终审法院上诉讼费裁决原则、上诉人与控方索费门槛、以及独立讼费上诉程序，详见 **16 Institution § 0F.4 讼费命令独立上诉** 与 **§ 0H.3 上诉阶段诉讼费用裁决**。
 
-- **s.13 CCCO**：上诉败方须向控方支付讼费，但**这并不随败诉自动产生**；法庭的测试是该上诉“was or is without merit”（即理由不具合理可争辩性，**not reasonably arguable**）。法官须按 s.15 考虑讼费金额（须具补偿性且公正合理）；控方须提供费用估算；**被告必须获给予机会**就“应否判费”（liability）与“负担能力”（quantum）两个层面陈词（*Chui Shu Shing*）〔OLD-LG99 L342–L376 "“without merit” means the appeal is not reasonably arguable"·往届仅参考〕。
-- **“without merit”的典型形态**：上诉只是把审讯中已提出过的论点原样重提（*Poon Chi-hung*）；要求对陪审团事实认定作纯事实重审；提出指控原审“错误指导”但该指控本身不获采纳；或整宗上诉全无 merit 形迹〔OLD-LG99 L349–L364 "raised the same points in the appeal that he has raised previously"·往届仅参考〕。
+- **s.13 CCCO**：上诉败方须向控方支付讼费，但**这并不随败诉自动产生**；法庭的测试是该上诉“was or is without merit”（即理由不具合理可争辩性，**not reasonably arguable**）。法官须按 s.15 考虑讼费金额（须具补偿性且公正合理）；控方须提供费用估算；**被告必须获给予机会**就“应否判费”（liability）与“负担能力”（quantum）两个层面陈词（*Chui Shu Shing*）〔OLD-LG99 L342–L376 "“without merit” means the appeal is not reasonably arguable"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **“without merit”的典型形态**：上诉只是把审讯中已提出过的论点原样重提（*Poon Chi-hung*）；要求对陪审团事实认定作纯事实重审；提出指控原审“错误指导”但该指控本身不获采纳；或整宗上诉全无 merit 形迹〔OLD-LG99 L349–L364 "raised the same points in the appeal that he has raised previously"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 **逐型机制**：(i) 重提审讯论点——上诉的任务是指出"原审犯了可上诉的法律错误"，把陪审团／原审法官已裁断过的事实争点原样重提，上诉庭视为未提出理由；(ii) 纯事实重审——刑事上诉不重审事实认定，除非原裁断不安全；(iii) "错误指导"指控不获采纳——若原审给的法律指导本身正确，指控落空；(iv) 全无 merit 形迹——连理由本身都牵强附会，最危险，会招致 s.83W loss of time 与加刑。辩方评估上诉前应先问：我的理由是"原审错了"还是"原审不喜欢我的案情"——后者不是理由。
-- **辩方得上诉费**：成功撤销定罪时可得；可因多提不成立理由耗时而扣减（*趙鳳娟*／*Ng Shui Lun*）〔OLD-LG99 L254–L264 "本庭認為不應行使酌情權"·往届仅参考〕。
+- **辩方得上诉费**：成功撤销定罪时可得；可因多提不成立理由耗时而扣减（*趙鳳娟*／*Ng Shui Lun*）〔OLD-LG99 L254–L264 "本庭認為不應行使酌情權"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 ### 0K.5 Wasted costs（s.18）与 s.17
 
-- **对象**：针对法律或其他代表**个人**；定义：一方因代表（或其雇员）**严重不当作为或不作为**、**不当拖延或其他严重失当行为**而招致的、事发后认为不应由该方承担的费用〔OLD-LG99 L493–L505 "any seriously improper act or omission"·往届仅参考〕。
-- **排除**：不适用于上诉委员会或 CFA（s.2 定义只含 MC/DC/CFI/CA）〔OLD-LG99 L509–L512 "Does not apply to Appeal Committee or CFA"·往届仅参考〕。
-- **wasted costs 的程序**：法庭在作出命令前，必须给予有关代表合理的机会出庭陈词（s.18(2)）；若被命令的是政府律师，则由政府收入支付（s.18(6)）；命令时须兼顾对抗制下无畏讼辩的利益（s.18(3)）；且法庭必须定出明确数额，不得交由评定程序处理〔OLD-LG99 L516–L524 "a reasonable opportunity to appear before the court"·往届仅参考〕。
-- **门槛**：*Medcalf* 确立 wasted costs 是**最后手段**；当律师的答辩受法律专业特权约束时，法庭须极其谨慎。*Tam Yi Chun* 指出：提出一项经验律师本应知道不成立的上诉理由，本身**不构成**严重不当。*Mark Sutherland* 确立香港门槛比民事案件与英国更高——针对个人的 draconian 命令只限于严重不当行为或严重失当，单纯的失误判断不足以构成〔OLD-LG99 L554–L637 "It is a last resort."·往届仅参考〕。
-- **s.17（不必要或不正当作为所致费用）**：此项费用**无须证明严重不当**——凡案件若处理妥当就不会发生的作为或不作为均可构成（*Denning*；*Au Yeung Lai Hung* 采用此口径）；惟“as a result of”要求费用与该作为或不作为之间存在因果关系〔OLD-LG99 L484–L490 "A causal link is required"·往届仅参考〕。
+- **对象**：针对法律或其他代表**个人**；定义：一方因代表（或其雇员）**严重不当作为或不作为**、**不当拖延或其他严重失当行为**而招致的、事发后认为不应由该方承担的费用〔OLD-LG99 L493–L505 "any seriously improper act or omission"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **排除**：不适用于上诉委员会或 CFA（s.2 定义只含 MC/DC/CFI/CA）〔OLD-LG99 L509–L512 "Does not apply to Appeal Committee or CFA"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **wasted costs 的程序**：法庭在作出命令前，必须给予有关代表合理的机会出庭陈词（s.18(2)）；若被命令的是政府律师，则由政府收入支付（s.18(6)）；命令时须兼顾对抗制下无畏讼辩的利益（s.18(3)）；且法庭必须定出明确数额，不得交由评定程序处理〔OLD-LG99 L516–L524 "a reasonable opportunity to appear before the court"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **门槛**：*Medcalf* 确立 wasted costs 是**最后手段**；当律师的答辩受法律专业特权约束时，法庭须极其谨慎。*Tam Yi Chun* 指出：提出一项经验律师本应知道不成立的上诉理由，本身**不构成**严重不当。*Mark Sutherland* 确立香港门槛比民事案件与英国更高——针对个人的 draconian 命令只限于严重不当行为或严重失当，单纯的失误判断不足以构成〔OLD-LG99 L554–L637 "It is a last resort."·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
+- **s.17（不必要或不正当作为所致费用）**：此项费用**无须证明严重不当**——凡案件若处理妥当就不会发生的作为或不作为均可构成（*Denning*；*Au Yeung Lai Hung* 采用此口径）；惟“as a result of”要求费用与该作为或不作为之间存在因果关系〔OLD-LG99 L484–L490 "A causal link is required"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 
 **SG07 讼费争点的落位**：法官说本应认罪，未指明额外费用或特殊诉讼行为。先撤令；金额、财力及法援是另层。客户称现金是积蓄，题书未裁定财力。〔S7 L108 "I also order you to pay the Prosecution’s costs."〕；A4.3。
 
@@ -772,7 +765,7 @@ flowchart TD
 
 适用 SG07 A4.1：被告若不服刑期拟提出上诉，**辩方律师**必须以一审法官在《判刑理由（`Reasons for Sentence`）》中明确写明的事实认定与量刑推演步骤为审查靶点，逐项核查法官有否选错量刑起点、误用加重因素或漏给折扣，从而提炼出具体的**可上诉错误**（如量刑犯下原则性错误 `wrong in principle` 或总刑期明显过重 `manifestly excessive`）以撰写上诉理由。 ^sg07-sentence-appeal
 
-- **不可上诉的情形**：法定固定刑（如成年谋杀终身监禁）不可上诉；表述为“shall be liable to…”的酌情刑罚方可上诉〔OLD-EXA L103〕。
+- **不可上诉的情形**：法定固定刑（如成年谋杀终身监禁）不可上诉；表述为“shall be liable to…”的酌情刑罚方可上诉〔OLD-EXA L103 "shall be liable to"·往届仅参考〕。 （以上依据往届材料口径，本届材料未见相反规定）
 - **许可与程序**：依据 CPO s.83G 及 s.83I，刑期上诉**必须取得上诉法庭许可（Leave to appeal）**，使用 Form XI 申请；28 日法定死线适用 CPO s.83Q(2) 判刑迟于定罪逾 7 日顺延规则。详见 16 Institution § 0C.1–0C.2。
 - **刑期五型理由与倒推攻防**：① Not justified in law（超越法定权限）；② Wrong in principle（选错刑种/误用 totality）；③ Manifestly excessive（*Yao William* 压碎性失衡）；④ Wrong factual premise（以无证据事实加刑，如 SG07 误当连环盗窃犯）；⑤ Significant alteration in circumstances（判后新指引 *Seabrook* / 判后立功 *Yau Kwok Yin*）。详见 16 Institution § 0F。
 - **上诉风险与退出时机**：警惕加刑风险与 CPO s.83W 损失时间令（不计入刑期）；无胜算者依据 CAR r.39 递交 Form VII 放弃上诉锁定风险。详见 16 Institution § 0D。
@@ -787,7 +780,7 @@ flowchart TD
 
 > **承接**：前面各节是"规则是什么"，本节回答"实务上最容易在哪里出错"——暗礁十二条配全流程核对清单，逐闸自检。
 
-> 对应合同「实务暗礁与核对清单」。0M.1 十二条高频失误把 0B–0L 各深节的红线反向列出（考场与实务都看）；0M.2 把定罪到判后的每个闸门变成「自检问题＋未过时的动作」，逐闸走完才算备妥。各闸做错的具体后果与依据统一收口 [0N 总表](#0n-环节不做后果链依据-总表索引)。
+> 对应合同「实务暗礁与核对清单」。0M.1 十二条高频失误把 0B–0L 各深节的红线反向列出（考场与实务都看）；0M.2 把定罪到判后的每个闸门变成「自检问题＋未过时的动作」，逐闸走完才算备妥。各闸做错的具体后果与依据统一收口 [0N 总表](#0N.%20%E7%8E%AF%E8%8A%82%C3%97%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%E9%93%BE%C3%97%E4%BE%9D%E6%8D%AE%20%E6%80%BB%E8%A1%A8%EF%BC%88%E7%B4%A2%E5%BC%95%EF%BC%89)。
 
 ### 0M.1 实务暗礁十二条（考场与实务高频失误）
 
@@ -806,7 +799,7 @@ flowchart TD
 
 ### 0M.2 全流程核对清单（定罪→判后，逐闸自检）
 
-每个闸门给出一道自检问题与未过时的动作；做错的具体后果与依据统一收口 [0N 总表](#0n-环节不做后果链依据-总表索引)。
+每个闸门给出一道自检问题与未过时的动作；做错的具体后果与依据统一收口 [0N 总表](#0N.%20%E7%8E%AF%E8%8A%82%C3%97%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%E9%93%BE%C3%97%E4%BE%9D%E6%8D%AE%20%E6%80%BB%E8%A1%A8%EF%BC%88%E7%B4%A2%E5%BC%95%EF%BC%89)。
 
 | # | 闸门（时序） | 自检问题（辩方视角） | 未过时的动作 | 深节回点 |
 |---|---|---|---|---|
@@ -846,7 +839,7 @@ flowchart TD
 | 11 | 求情口径：认罪后提抗辩/争议 Brief Facts；审讯后讲悔意/透露上诉 | 场合错位的发言 | 【记录缺失】可采性归零或反向伤害；保证求情是两份题：为何犯、为何不再犯 | 〔CR8 L1353 "DO NOT: (1) raise a defence; (2) dispute the Brief Facts."；CR8 L1363–L1367 "do not mention plans to appeal"〕 |
 | 12 | 讼费：无罪后不即时表示申请；被索费不回应“特殊情况”与负担能力；超 21 日才想起上诉讼费令 | 金钱后果固化 | 【自动后果】迟申请“loath to entertain”；【制裁暴露】abuse 线被默认；负担能力未记录则数额无从压 | 往届课堂例子；命令上诉见0L.5。〔OLD-LG99 L223–L245 "Immediately after a not guilty verdict is delivered"·往届仅参考〕 |
 | 13 | 上诉启动：不读判刑理由、不核 28 日钟起算点（s.83Q） | 时限与理由基础流失 | 【自动后果】28 日钟持续走；【要素错失】理由不 arguable 即被讼费风险 | 〔OLD-EXA L110 "can be given within 28 days of sentencing"·往届仅参考；CR8 L1381 "You should review these carefully to see whether"〕 |
-| 14 | 上诉评估：不达标仍递上诉（total lack of merit），或不达标不弃 | 风险命令 | 【制裁暴露】s.83W loss of time（上诉期羁押不计刑）＋可加刑；续 renew 可再加；应尽早 Form VII | 〔OLD-EXA L124–L126 "A total lack of merit"·往届仅参考〕 |
+| 14 | 上诉评估：不达标仍递上诉（total lack of merit），或不达标不弃 | 风险命令 | 【制裁暴露】s.83W loss of time（上诉期羁押不计刑）＋可加刑；续 renew 可再加；应尽早 Form VII | 〔OLD-EXA L124–L126 "A total lack of merit"·往届仅参考〕 | （以上依据往届材料口径，本届材料未见相反规定）
 
 **使用口径**：本表每行回对应深节展开；写 SG07 答案时按行 4/7/9/10/12/13 挑论点（“法官言行→程序错→后果”三段式），写 SG08 备忘录按行 13/14 作可行性与风险面。
 
@@ -862,7 +855,7 @@ flowchart TD
 
 | SG07 争点（Brief A Q4／Brief B Q3） | 本卡落点 | 关键定位 |
 |---|---|---|
-| 每罪 2.5 年起点上加 2 年＋流行情报加刑 | [0F 法定加刑](#0f-法定加刑s27-osco-与-s56a-ddo) | TO s.11(1) 在 OSCO Sch.1 摘录；s.27 普遍性与有组织犯罪是不同入口；无统一50%上限 |
+| 每罪 2.5 年起点上加 2 年＋流行情报加刑 | [0F 法定加刑](#0F.%20%E6%B3%95%E5%AE%9A%E5%8A%A0%E5%88%91%EF%BC%9As.27%20OSCO%20%E4%B8%8E%20s.56A%20DDO) | TO s.11(1) 在 OSCO Sch.1 摘录；s.27 普遍性与有组织犯罪是不同入口；无统一50%上限 |
 | “serial burglar（Somalia 前科）”与 s.65C 清白记录冲突 | [0B.3 记录面]＋[0L.1 理由④] | wrong factual premise；承认事实约束与撤回 |
 | “came to Hong Kong to commit these burglaries” | [0B.4]＋[0L.1] | 无证据支持的推定；Form 8 身份可加重原则与比例（Mahabul Alam Khan／Junaid Ahmed） |
 | 三罪 4.5×3＝13.5 年 | [0G 并串与 totality] | 二段式；总刑 crushing 面 |
@@ -934,7 +927,7 @@ SG08 围绕判后救济展开，涉及 Jeff Sham（MC→CFI 定罪与刑期上�
 | clear record | 讲义把单纯clear record通常作为中性因素，不能保证额外减刑。 | 〔CR8 L1072 "- A Clear Record is not a mitigating factor: it is merely neutral: HKSAR"〕 |
 | youth | 年龄一般不是减轻因素，除非极年轻或极年老；20 岁左右的被告应改在 s.109A 下论证（对账补充，见 EX01 G1、G6） | 〔L8N L1079 "Youth / old age unless exceptionally young / old"〕〔📄R20 Slide 17〕 |
 | 爆窃起点 | 住宅爆窃通常判即时监禁，起点约 3 年；商业爆窃约 2.5 年（对账补充，见 EX01 G4） | 〔📄R20 Slide 11〕〔L12N L112 "The usual tariff for commercial burglary is 2.5 years imprisonment."〕 |
-| 认罪通常减幅 | 首个可用机会认罪通常获1/3减幅，是通常高位而非量刑starting point；其后按程序阶段递减，仍有司法裁量 | 〔CR8 L978 "a 1/3 discount on any term of imprisonment"；CR8 L620 "high watermark"〕 |
+| 认罪通常减幅 | 首个可用机会认罪通常获1/3减幅，是通常高位而非量刑starting point；其后按程序阶段递减，仍有司法裁量 | 〔CR8 L978 "a 1/3 discount on any term of imprisonment"；CR8 L620 "consider all mitigating factors simultaneously when assessing the overall discount"〕 |
 | 时间节点 | Ngo Van Nam原则强调认罪时间及程序进展，不能只看首次出庭日期。 | 〔CR8 L978–L990 "- a 1/3 discount on any term of imprisonment will only be given if"〕 |
 | 重犯 | 既往处罚未阻止再犯可影响起点，但须具体说明关联，不把任何旧定罪一概同等处理。 | 〔CR8 L1116 "- Persistent re-offending in the same or similar offences – an offender should not"〕 |
 | Newton争议 | 法庭不愿按被告版本判刑且存在实质争议时，须检查事实聆讯需要。 | 〔CR5 L378 "Where there is a substantial dispute on the facts and the court is not"〕 |
