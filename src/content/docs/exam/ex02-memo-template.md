@@ -166,7 +166,7 @@ flowchart LR
 
 ## 0E. Part 2（及 Part 1 保护行动）必写清单
 
-> 保护行动由哪些理由触发、怎样综合评估、组合情形怎么写，见 EX01 §10A 三张表；期限与表格细节见 EX01 §11。本节是总清单。
+> 保护行动由哪些理由触发、怎样综合评估、组合情形怎么写，见 EX01 §9A 三张表；期限与表格细节见 EX01 §10。本节是总清单。
 
 | 项 | 内容 | 依据 |
 |---|---|---|
@@ -174,7 +174,7 @@ flowchart LR
 | 法院与条文 | 区院／原讼庭 → CA：ss.82、83、83G、83I CPO；裁判法院 → CFI：s.113 MO | 〔📄R24D Slide 17〕〔R21 L235 "D should appeal against his convictions and sentences under s. 113 MO to the CFI"〕 |
 | 是否需要许可 | 混合事实与法律、量刑：需要 | 〔📄R24S Slide 12〕 |
 | 表格 | Form XI；裁判法院 Forms 101／102 | 〔R22 L176 "He needs leave to appeal, must file Form XI"〕 |
-| 期限与计算 | 上诉庭 28 日（s.83Q）翌日起算；判刑晚于定罪逾 7 日的，这 28 日从判刑起算，当日仍不计入（s.83Q(2)）；裁判法院 14 日（s.114 MO）定罪当日起算；写出具体日期；遇公众假期顺延。计算细节以 EX01 §11 为准 | 〔📄R24S Slide 12〕〔R22 L176 "Time starts to run on the next day."〕〔R21 L235 "Time starts to run on December 10th so the deadline is December 23rd."〕〔L10 L601 "where sentence is passed more than 7 days after the date of conviction"〕 |
+| 期限与计算 | 上诉庭 28 日（s.83Q）翌日起算；判刑晚于定罪逾 7 日的，这 28 日从判刑起算，当日仍不计入（s.83Q(2)）；裁判法院 14 日（s.114 MO）定罪当日起算；写出具体日期；遇公众假期顺延。计算细节以 EX01 §10 为准 | 〔📄R24S Slide 12〕〔R22 L176 "Time starts to run on the next day."〕〔R21 L235 "Time starts to run on December 10th so the deadline is December 23rd."〕〔L10 L601 "where sentence is passed more than 7 days after the date of conviction"〕 |
 | 讼费上诉 | 考试句只写：依 s.19 CCCO，以 notice of motion 在 21 日内上诉，并写明向哪个法院；**不必算出最后一日**。Form XI 是否同时提交、21 日从哪天起算，见 O-EX02-5 | 〔MAILC L42 "for the purposes of your exam, you do not need to calculate the last day to appeal a costs order"〕〔MAILC L42 "only state that the appeal must be made within 21 days by Notice of Motion under s. 19CCCO"〕〔📄R24D Slide 17〕 |
 | 保释等候上诉 | 向哪个法院、条文、Lau Man Kin 测试：理由强，且上诉审理前会服完刑期的大部分 | 〔📄R24D Slide 17〕〔R21S L143 "D should apply for bail pending appeal"〕〔L12T L1660 "whether they have strong grounds of appeal and whether they will have served"〕〔L12T L1663 "the substantial part of their sentence before the appeal can be heard."〕 |
 | 新证据 | s.83V CPO／s.118(1)(b) MO | 〔R21 L236 "D may also wish to apply to admit fresh evidence on appeal"〕 |
@@ -260,7 +260,7 @@ s. 113 MO: do not write the proviso.] This is a [grade] ground of appeal.
 (2) ...
 
 4. Sentence
- ▶ 插口 B　取材：EX01 §7（G 组）＋ §10A 表二"是否上诉量刑"
+ ▶ 插口 B　取材：EX01 §7（G 组）＋ §9A 表二"是否上诉量刑"
 [Starting point and tariff authority.] [Aggravating / mitigating
 factors and any error of principle.] [Totality / consecutive.]
 [Risk of increase under s. 83I CPO or loss of time under s. 83W CPO.]
@@ -281,7 +281,7 @@ defendant's means must be considered: HKSAR v Wai Sau Cheong. Here
 Although [fact], this is not a ground of appeal because [reason].
 
 7. Action to protect [D]'s interests
- ▶ 插口 E　取材：EX01 §10A 表一（单条触发）、表二（综合评估）、
+ ▶ 插口 E　取材：EX01 §9A 表一（单条触发）、表二（综合评估）、
  表三（组合情形）
 [Client's instructions.] [Bail pending appeal: test and court.]
 [Trial transcript.] [Fresh evidence.]
@@ -289,7 +289,7 @@ Although [fact], this is not a ground of appeal because [reason].
 PART 2
 
 8. Procedural steps
- ▶ 插口 F　取材：EX01 §11
+ ▶ 插口 F　取材：EX01 §10
 [D] should appeal to the [Court of Appeal under ss. 82, 83, 83G and
 83I CPO / Court of First Instance under s. 113 MO]. [Leave is required
 because the grounds involve mixed questions of law and fact; the

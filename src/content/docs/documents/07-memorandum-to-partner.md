@@ -67,7 +67,7 @@ description: "教授对判后内部备忘录的全部起草口径：理由评级
 **表格、死线与操作**
 - **Form XI＋notice of motion**——CA 轨用 Form XI 申请 leave 连 notice of motion；**notice of motion 载明 grounds，无论是否 leave 阶段都要递交**〔SG8REC L568–580〕。
 - **两条死线分开算**——定罪＋刑期上诉：**判后 28 日**（自 sentence 起算，非 conviction）；**讼费上诉：21 日、不需 leave、是独立文件**，但可与主上诉同一聆讯审理〔SG8REC L584–600〕。
- - ⚠️ **与讲义对账**："自 sentence 起算"只在判刑迟于定罪逾 7 日时成立（s.83Q(2)）；同日或 7 日内判刑的，定罪上诉 28 日自定罪翌日起算〔L10 L601 "where sentence is passed more than 7 days after the date of conviction"〕〔L10 L621 "Do not count the day of conviction or sentence for an appeal to the CA."〕。考试中讼费上诉不必算出最后一日，只写 s.19 CCCO、Notice of Motion、21 日和法院〔MAILC L42 "for the purposes of your exam, you do not need to calculate the last day to appeal a costs order"〕。详见 EX01 §11。
+ - ⚠️ **与讲义对账**："自 sentence 起算"只在判刑迟于定罪逾 7 日时成立（s.83Q(2)）；同日或 7 日内判刑的，定罪上诉 28 日自定罪翌日起算〔L10 L601 "where sentence is passed more than 7 days after the date of conviction"〕〔L10 L621 "Do not count the day of conviction or sentence for an appeal to the CA."〕。考试中讼费上诉不必算出最后一日，只写 s.19 CCCO、Notice of Motion、21 日和法院〔MAILC L42 "for the purposes of your exam, you do not need to calculate the last day to appeal a costs order"〕。详见 EX01 §10。
 - **Form 102（MC 轨对照）**——裁判法院轨用 Form 102、判后 14 日，存档后裁判官有义务准备裁断理由；写备忘录时先确认本案法院层级选对表格〔SG8REC L384〕。
 - **Bail pending appeal**——上诉法庭轨向 JA 申请；**先存档再申请**；胜算不足时如实写"probably not"〔SG8REC L580〕。
 - **leave 机制的存在理由是过滤**——"filter it out"无胜望的上诉；写 leave 申请时理由强度就是一切〔SG8REC L30〕。
