@@ -32,6 +32,7 @@ html { scroll-behavior: smooth; }
   /* Widened reading canvas */
   --sl-content-width: 92rem;
   --sl-sidebar-width: 19rem;
+  --sl-toc-width: 19rem;
 }
 
 :root[data-theme='dark'] {
@@ -133,9 +134,16 @@ header.header starlight-theme-select label {
     width: calc(100% - var(--sl-sidebar-width)) !important;
   }
 
-  /* Make TOC sidebar a crisp, fixed width column */
+  /* Make TOC sidebar a crisp, user-adjustable width column */
   .right-sidebar-container {
-    width: var(--sl-sidebar-width) !important;
+    width: var(--sl-toc-width) !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* TOC inner panel follows --sl-toc-width instead of the shared sidebar var */
+  .right-sidebar .sl-container {
+    width: calc(var(--sl-toc-width) - 2 * var(--sl-sidebar-pad-x)) !important;
+    max-width: none !important;
   }
 
   /* Content column fills the pane edge-to-edge up to the TOC (no dead gap) */
@@ -1611,4 +1619,58 @@ nav.sidebar-content .top-level > li:first-child > details > summary,
 nav.sidebar-content .top-level > li:first-child > .group-label {
   border-left: 3px solid var(--gold);
   padding-left: 8px;
+}
+
+/* ==========================================================================
+   Resizable Sidebar Drag Handles (script: /scripts/resizable-sidebars.js)
+   ========================================================================== */
+.sidebar-drag-handle {
+  display: none;
+}
+
+@media (min-width: 72rem) {
+  .sidebar-drag-handle {
+    display: block;
+    position: fixed;
+    top: var(--sl-nav-height);
+    bottom: 0;
+    width: 10px;
+    z-index: calc(var(--sl-z-index-menu) + 1);
+    cursor: col-resize;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .sidebar-drag-left {
+    left: calc(var(--sl-sidebar-width) - 5px);
+  }
+
+  .sidebar-drag-right {
+    right: calc(var(--sl-toc-width) - 5px);
+  }
+
+  .sidebar-drag-handle::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 4px;
+    width: 2px;
+    background: transparent;
+    transition: background 0.15s ease;
+  }
+
+  .sidebar-drag-handle:hover::after,
+  .sidebar-drag-handle.dragging::after {
+    background: var(--sl-color-accent);
+  }
+
+  body.sidebar-dragging {
+    user-select: none !important;
+    cursor: col-resize !important;
+  }
+
+  body.sidebar-dragging * {
+    cursor: col-resize !important;
+  }
 }

@@ -25,6 +25,13 @@ export default defineConfig({
 			],
 			head: [
 				{
+					tag: 'script',
+					attrs: {
+						src: '/pcll-criminal-cards/scripts/resizable-sidebars.js',
+						defer: true,
+					},
+				},
+				{
 					tag: 'link',
 					attrs: {
 						rel: 'preconnect',
