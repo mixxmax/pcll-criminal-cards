@@ -91,7 +91,7 @@ cohort: "2026-27"
 - **非 PIA 的未警诫也要写**——即使说话人不是权势人士，仍可写"他当时应当警诫而未警诫"；分量轻（"minimal weight"）但教授明确 "still put it in"〔SG7REC L462 "But still put it in."〕。
 
 **法律构件**
-- **PIA 只在身份有争议时展开**——对方是警员就不必细写；有争议时用 *Deokinanan v R* [1969] 1 AC 20 两肢：(i) 该人对被告或检控程序是否有权力或控制；(ii) 被告是否认为他是权势人士〔SG6REC L314 "If it's a police officer, then you don't really have to go into so much detail"〕〔SG7REC L290–L293 "He was barring their entry to onwards towards immigration,"〕。
+- **PIA 每名执法人员都要一句话写明，并写"被告也这样认为"；只在身份有争议时才展开分析**——对方是警员，不必细写理由，但仍要点明，例如"PW2, as a police officer investigating the burglary, was a person in authority and the Defendant perceived him as such"。LGS15 讲评中，五份 Lucky Draw 提交有四份因漏写被教授补上，教授把它列为两大失分之一〔PT2 L53 "State that PW2 + PW3 were people in authority + D perceived them as such"〕〔OT L218 "the student has forgotten to say that PW two and three were people in authority and were perceived as such by the defendant"〕〔OT L222 "I think probably the two main omissions were the people and authority argument and and the dissipation argument"〕。身份有争议时用 *Deokinanan v R* [1969] 1 AC 20 两肢：(i) 该人对被告或检控程序是否有权力或控制；(ii) 被告是否认为他是权势人士〔SG6REC L314 "If it's a police officer, then you don't really have to go into so much detail"〕〔SG7REC L290–L293 "He was barring their entry to onwards towards immigration,"〕。（2026-12-05 修正：原写"PIA 只在身份有争议时展开"，易被读成警员可以不写，已按 LGS15 批改改正，原句保留于处理说明。）
 - **自愿性两段式**（*Chau Ching Kay v HKSAR* [2002] 1 HKLRD 99）：(i) 客观上权势人士有无作出足以构成利诱的行为；(ii) 控方能否在排除合理疑点程度上证明该利诱未影响被告心智〔SG6REC L338 "Whether the prosecution have proved beyond reasonable doubt that"〕。举证责任在控方，标准是排除合理疑点〔L12T L1905 "the burden is on the prosecution to prove that any statement was voluntary"〕。
 - **违反 R&Ds 写明条文编号**——逐项列 Rule／Direction 号；注意 Rule 7 适用于海关、ICAC、入境处等纪律人员，**很可能不适用于普通保安员**；**没有违反 R&Ds 陈述仍可被裁定非自愿**〔SG6REC L314 "you need to quote which which rules"〕〔SG6REC L342 "Doesn't have to be reliant on rules and directions and breaches."〕〔SG7REC L398 "I'm looking at Rule Seven."〕〔SG6REC L338–L338 "Whether the prosecution have proved beyond reasonable doubt that"〕〔SG7REC L270 "And what about 6d? Statement has no value in"〕〔SG7REC L398–L401 "I mean, I think so. You could argue that"〕。
 - **剩余裁量要写，并写明请法庭考虑的因素**——年龄、同行家属处境、焦虑与精神状况等个案因素；衡量证明价值与偏见效果；可参 *SJ v Lam Tat Ming*。往届范本以 "further and/or alternatively" 作备位收尾〔SG6REC L342 "what factors are you inviting the court to apply"〕〔SG7REC L398–L405 "I mean, I think so. You could argue that"〕。
@@ -156,6 +156,34 @@ cohort: "2026-27"
 
 **常见组合**（往届讲评）：拒绝律师＋不给水药 → principle (c)、D8、D4〔📄R1419 Slide 43〕〔R21 L92 "Breach of D. 4 – denial of water, medication, not taken to see doctor"〕；语言问题＋不让阅读 → D6、Rules 4、5〔📄R24D Slide 4〕；迟延警诫 → Rule II〔R21 L71 "Breach of R. 2 in late caution"〕。
 
+### Lucky Draw 批改口径（2026 Aug 补考 Melvin 案，五份提交）
+
+> 材料：luckydrawnew 五份提交的转写稿（含教授手写批注）与 LGS15 本人录音转写。PT 三份有口头讲评，FT 两份只有书面批注。题目指示不必反对 PRCS、Pol 153。属**教授批改口径**，说明怎样写会加分或扣分，不是评分标准本身。详细调查见 Fung Pak Hong RPE 研究基础 第六节。
+
+| 提交 | RPE 分 | 主要失分 |
+|---|---|---|
+| PT3 | 4/5（最高） | 没点出威胁与诱因合起来形成压迫气氛；漏写 PW3 是 PIA；把"请律师不会造成延误"的论证写进 Notice |
+| PT2 | 3.5/5 | 引言没写反对理由；反对了不用反对的 PRCS；"the statement"指代不清；漏未消散 |
+| FT2 | 3.5/5 | 论证过多；13 小时与 14 小时前后不一；压迫气氛没写起点 |
+| PT1 | 3/5 | 标题双线漏写 CS；把客户指示写反成"did not confess"；漏 PIA 与未消散；R&D 违反套到现场陈述 |
+| FT1 | 2.5/5 | 细节过多、用语不够正式；写控方版本、控罪名称、请法庭安排 voir dire |
+
+**由批改得出的起草要求**（与上文口径重复的不再列）：
+
+- **引言同时写反对对象和两层理由**：非自愿，及／或剩余裁量排除〔PT2 L38 "on the grounds they were made involuntarily and/or in breach of the judge's residual discretion"〕。
+- **标题双线逐一列出每份被反对的陈述**，与引言一致（PT1 引言写了 CS、标题漏写，被点名）。
+- **按陈述分节、按时间顺序写**，较不重复〔OT L54 "it would make more sense to deal with the two confessions separately"〕。
+- **威胁与诱因合起来写成压迫气氛，并写明起点**：固定句"The combined effect of the threats and inducement created a climate of oppression"〔PT3 L58 "The combined effect of the threats and inducement created a climate of oppression"〕；起点如"begun by PW2 at the scene of arrest"〔FT2 L87 "begun by PW2 at the scene of"〕。
+- **后一份供认必写影响未消散，并写理由**：如后来的警员重复了先前的谎言〔PT2 L90 "Argue that effect of PW2's misconduct had not dissipated despite long delay as PW3 repeated PW2's lie re CCTV"〕。
+- **R&D 违反对准它适用的那份陈述**：现场口头陈述一般不涉 R4、R5、D4、D8，改写"was obtained unfairly"〔PT1 L108 "these only relate to ROI"〕；R&D 写到小项（如 Rule IV(e)、Direction 8(a)(i)）的写法打 ✓（FT2）。
+- **因果句用判例用语**：如"sapped his free will"、"induced him to confess"、"forced him to make a confession he would not have made"〔FT1 L59 "sapped his free will"〕；避免笼统的"rendering it involuntary"，写明是 CS 还是 ROI〔OT L270 "Try not to use rendering it involuntary"〕。
+- **不写论证、反驳和控方版本**：为何不会延误、逐条反驳证据、控方说法，一律留口头陈词〔PT3 L78 "omit this — for oral submission"〕〔FT2 L53 "omit — stick to grounds of objection. Arguments as to why are for oral submission"〕〔FT1 L92 "No need to set out what P's case is or counter their assertions"〕；细节过多会被扣分〔FT1 L9 "Overall too much detail + use more formal language re inducements, threats, oppression"〕。
+- **只反对手上有的文件，按题目指示**：不反对没有给的文件，也不必写"这份不在范围内"〔OT L50 "You you do not need to object to any documents you do not have"〕〔PT2 L80 "no need to object to PRCS but argue D8 is breached re ROI"〕〔FT1 L98 "No need to state as exam instructions were to ignore"〕。
+- **不在 Notice 里请法庭安排程序**：voir dire 何时开，审前覆核时已决定〔FT1 L89 "this would have already been decided at PTR"〕。
+- **用交叉引用避免重复**：如"As set out in para. 7 above, there was a breach of D4"〔FT2 L103 "As set out in para. 7 above, there was a breach of D4"〕。
+- **与客户指示一致、数字和指代前后一致**：PT1 把承认作过陈述写成"did not confess"〔PT1 L47 "Not your client's instructions — he admits making the cautioned statement"〕；FT2 13 小时与 14 小时不一。
+- 五份都没有在 RPE 部分引判例或条例，失分没有一处来自引用。
+
 ## 参考范例与 precedent
 
 - 本届官方指引：[📄 Notice of Objection Guidelines 2026 docx](/pcll-criminal-cards/files/documents/guidelines-notice-objection-2026.docx)（GD26，评分基准）
@@ -171,12 +199,21 @@ cohort: "2026-27"
 - [ ] 每句过了"陈述事实 vs 威胁 vs 利诱 vs 压迫"的定性？
 - [ ] 被告自身心理与外界言行造成的压力分清了？
 - [ ] 术语是 threat/inducement/oppression，无自造词？
-- [ ] PIA 只在有争议时用 *Deokinanan* 两肢展开？
+- [ ] 每名执法人员都一句话写明是 PIA、被告也这样认为？有争议时才用 *Deokinanan* 两肢展开？
 - [ ] 自愿性两段式测试的实质写全（Notice 正文不点判例名）？
 - [ ] R&D 违反按条文号列出、并说明无违反亦可非自愿？
 - [ ] 剩余裁量备位＋具体因素（不只是重复自愿性的事实）？
 - [ ] 每项不当行为写明时间、地点、涉及的人和造成的后果（不必穷举每一下、每一句）？
 - [ ] 判例处理按 GD26／导师确认口径？
+- [ ] 标题双线逐一列出每份被反对的陈述，与引言一致？
+- [ ] 引言写明两层理由（非自愿，及／或剩余裁量）？
+- [ ] 只反对题目给了的文件，没写"不在范围内"之类的话？
+- [ ] 威胁与诱因合起来的压迫气氛写了，并写明起点？
+- [ ] 后一份供认写了影响未消散及理由？
+- [ ] R&D 违反对准适用的那份陈述（现场陈述多写"obtained unfairly"）？
+- [ ] 因果句用"sapped his free will"等用语，写明是 CS 还是 ROI？
+- [ ] 没写论证、反驳、控方版本，没请法庭安排程序？
+- [ ] 数字、时间、指代前后一致？
 
 <!-- BEGIN:cite-legend -->
 > [!info]- 引注图例
@@ -202,4 +239,14 @@ cohort: "2026-27"
 > | L6 | LGS.SIX.Notes.2026 | 本届讲义 | 2026-27 |
 > | L12T | LGS12 逐页讲课转录（本机自动转录，2026-11-26，未人工校对） | 本届讲义 | 2026-27 |
 > | MAILR | Norton 论坛答复：Judge's residual discretion – unfairness limb（2026-11-25） | 本届官方 | 2026-27 |
+> | PT1 | PT Submission 1（Lucky Draw 2026 Aug） | 本届官方 | 2026-27 |
+> | PT2 | PT Submission 2（Lucky Draw 2026 Aug） | 本届官方 | 2026-27 |
+> | PT3 | PT Submission 3（Lucky Draw 2026 Aug） | 本届官方 | 2026-27 |
+> | FT1 | FT Submission 1（Lucky Draw 2026 Aug） | 本届官方 | 2026-27 |
+> | FT2 | FT Submission 2（Lucky Draw 2026 Aug） | 本届官方 | 2026-27 |
+> | OT | LGS15 Otter Transcript - Exam and RPE Review (2026-11-25)（Lucky Draw 2026 Aug）.md) | 本届讲义 | 2026-27 |
 <!-- END:cite-legend -->
+
+## 处理说明
+
+- **2026-12-05**：吸收 Lucky Draw（2026 Aug 补考 Melvin 案）五份提交的 RPE 批改与 LGS15 口头讲评。① 修正"教授起草口径"中的 PIA 一条：原句"**PIA 只在身份有争议时展开**——对方是警员就不必细写"改为"每名执法人员都要一句话写明并写被告也这样认为，只在有争议时展开分析"；SG06 的原口径（警员不必细写）保留，两者不冲突。② 在"讲评录音中与 Notice 相关的口头要求"之后新增"Lucky Draw 批改口径"一节（得分表与 13 条起草要求）。③ 起草自检清单改一项、增九项。④ 图例增 PT1–PT3、FT1–FT2、OT。新增引注均按行号在转写稿原样核对。备份：`_workspace/backup-2026-12-05-d05-luckydraw/`。
