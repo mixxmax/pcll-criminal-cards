@@ -657,7 +657,6 @@ export default defineConfig({
 					items: [
 						{ label: 'EX · 考试答题引擎层总览', slug: 'exam' },
 						{ label: 'EX01 · 上诉理由穷举矩阵', slug: 'exam/ex01-appeal-grounds-matrix' },
-						{ label: 'EX02 · 备忘录考试模板', slug: 'exam/ex02-memo-template' },
 					],
 				},
 			],
